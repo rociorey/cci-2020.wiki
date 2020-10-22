@@ -3,6 +3,8 @@
 ## Internet
 [How internet works YT video](https://www.youtube.com/watch?v=7_LPdttKXPc) : explains what a server, client etc is
 
+[What is a protocol YT video](https://www.youtube.com/watch?v=0U31-O4oEPc)
+
 ## Javascript
 [Notes to learn JavaScript/P5.js by Allison Parrish](https://creative-coding.decontextualize.com/?fbclid=IwAR1SI3BRhZP8ohJ9WoxnCOezlhJ8tLD4DR4K1qR9Ee4WFLNd7LUSdmYg9RY)
 
