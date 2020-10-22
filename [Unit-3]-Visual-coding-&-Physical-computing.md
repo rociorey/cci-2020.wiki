@@ -11,7 +11,7 @@ When someone designs a website, it usually starts being just a folder in their c
 ![](https://github.com/rociorey/cci-2020/blob/main/Screenshot%202020-10-22%20at%2018.46.00.png) ![](https://github.com/rociorey/cci-2020/blob/main/p5js_folderstructure.png)
 
 
-What our tutor Indira was showing us today on the screen was the READ.ME pages of different projects in Glitch. These projects were meant to teach some code, hence why they took advantage of the text capability in the READ.ME file and used it to explain how to use and create the specific code they were trying to teach. 
+What our tutor Indira was showing us today on the screen was the README.md pages of different projects in Glitch. These projects were meant to teach some code, hence why they took advantage of the text capability in the READ.ME file and used it to explain how to use and create the specific code they were trying to teach. 
 
 
 ### Glitch
@@ -19,7 +19,9 @@ What our tutor Indira was showing us today on the screen was the READ.ME pages o
 
 
 
-### Node.js
+### Node.js + clarifications on servers, clients...
+The next thing we were taught was about [Node.js](https://en.wikipedia.org/wiki/Node.js). It's a JavaScript library for creating web servers. To understand it better it's useful to know what a library and a server are.
+
 both .js documents (one in front end and the other one in back end) communicate to each other asking and replying to commands. server.js is the javascript doc in the back endm whereas script.js is the one in the front (in the case of the glitch exmple)
 
 
