@@ -20,7 +20,7 @@ What our tutor Indira was showing us today on the screen was the README.md pages
 
 
 ### Node.js + clarifications on servers, clients...
-The next thing we were taught was about [Node.js](https://en.wikipedia.org/wiki/Node.js). It's a JavaScript library for creating web servers. To understand it better it's useful to know what a library and a server are. 
+The next thing we were taught was [Node.js](https://en.wikipedia.org/wiki/Node.js). It's a JavaScript library for creating web servers. To understand it better it's useful to know what a library and a server are. 
 A [library](https://en.wikipedia.org/wiki/Library_(computing)) is a set of code that's been previously written so you don't have to. You can make use of it in your own code as it was written to be used by others ([explanation here](https://www.quora.com/What-does-library-mean-in-the-case-of-programming-languages). 
 
 both .js documents (one in front end and the other one in back end) communicate to each other asking and replying to commands. server.js is the javascript doc in the back endm whereas script.js is the one in the front (in the case of the glitch exmple)
