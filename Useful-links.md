@@ -8,3 +8,8 @@
 [The Coding Train YouTube channel](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
 
 [The Coding Train introduction to P5.js playlist](https://www.youtube.com/watch?v=HerCR8bw_GE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&ab_channel=TheCodingTrain&fbclid=IwAR0GR2z_mgVocSBETyC2m6qXgEmE_mcCFI3TEyDFg0pmGk2YMJn9smB71ns)
+
+## Computing History
+[Computing course YT playlist by Crush Course](https://www.youtube.com/watch?v=tpIctyqH29Q&list=PLH2l6uzC4UEW0s7-KewFLBC1D0l6XRfye)
+
+[Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
