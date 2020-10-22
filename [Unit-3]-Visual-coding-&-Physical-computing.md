@@ -6,7 +6,9 @@
 In this lecture we were introduced to the programming language [JavaScript](https://en.wikipedia.org/wiki/JavaScript). JavaScript along with other languages ([HTML](https://en.wikipedia.org/wiki/HTML) and [CSS](https://en.wikipedia.org/wiki/CSS)), make what we see in the Web. With HTML you can get some basics, like writing a sentence. With CSS you style/give further characteristics to what you created in HTML. So, in case of text, in CSS you can select what typeface, what colour etc the text you wrote is. JavaScript is the one that allows you to make things interactive. For example, when you click on a button and something happens.
 
 When someone designs a website, it usually starts being just a folder in their computer. [The basic folder structure](https://openlab.bmcc.cuny.edu/mmp-240-fall-19-stein/2019/09/05/basic-website-folder-file-structure/) usually contains a file for HTML, which is usually called index.html but could be called whateveryouwant.html, a CSS file which is usually called style.css and the JavaScript file which usually is script.js. The files in this folder is what you're seeing usually in the left when in Glitch, P5.js etc projects. Many times you'll see a lot more files than the ones mentioned above, this is just a way of organising more complex code in different files.
-[[https://github.com/rociorey/cci-2020/blob/main/Screenshot%202020-10-22%20at%2018.46.00.png|alt=octocat]] ![](https://github.com/rociorey/cci-2020/blob/main/p5js_folderstructure.png)
+
+
+![](https://github.com/rociorey/cci-2020/blob/main/Screenshot%202020-10-22%20at%2018.46.00.png) ![](https://github.com/rociorey/cci-2020/blob/main/p5js_folderstructure.png)
 ### Node.js
 both .js documents (one in front end and the other one in back end) communicate to each other asking and replying to commands. server.js is the javascript doc in the back endm whereas script.js is the one in the front (in the case of the glitch exmple)
 
