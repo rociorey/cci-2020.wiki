@@ -30,10 +30,10 @@ The last thing we learnt in class was an introduction to [Websocket](https://en.
 
 
 ### Homework for next week
-> Go through the projects in Glitch that explained to use the code for JavaScript, Node.js and Websocket and remix (change, tweak) some of the code to get how it works
-> [Download](https://www.arduino.cc/en/Main/Software) the Arduino software that we'll be using to create projects in physical computing. Arduino is a platform that allows you to create electronics projects. 
-> Install the library Node.js in your computer in order to use it in your own projects
-> Download [visual studio code](https://visualstudio.microsoft.com/free-developer-offers/) to start coding in a development environment
+> * Go through the projects in Glitch that explained to use the code for JavaScript, Node.js and Websocket and remix (change, tweak) some of the code to get how it works
+> * [Download](https://www.arduino.cc/en/Main/Software) the Arduino software that we'll be using to create projects in physical computing. Arduino is a platform that allows you to create electronics projects. 
+> * Install the library Node.js in your computer in order to use it in your own projects
+> * Download [visual studio code](https://visualstudio.microsoft.com/free-developer-offers/) to start coding in a development environment
 
 
 
