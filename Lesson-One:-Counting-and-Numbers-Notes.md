@@ -213,6 +213,7 @@ Chrome – View -> Developer -> Javascript console
 
 Can also use control or command i
 
+![](https://github.com/rociorey/cci-2020/blob/main/console.log.png)
 
 ### What you can do with it
 With the Javascript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
