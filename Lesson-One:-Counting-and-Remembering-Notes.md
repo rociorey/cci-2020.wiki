@@ -216,11 +216,77 @@ Can also use control or command i
 ![](https://github.com/rociorey/cci-2020/blob/main/console.log.png)
 
 ### What you can do with it
-With the Javascript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
+With the JavaScript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
 
-# Example of Javascript Console, Strings, and Modifications:
+# Example of JavaScript Console, Strings, and Modifications:
 
+During the lecture, Joel took us through some of the basic console.log and string functions, described below. He was also using the [p5.js JavaScript basics site](https://github.com/processing/p5.js/wiki/JavaScript-basics) to do this, which explains all of the basic JavaScript commands.
 
+### Using console.log() and Variables
+
+![](https://github.com/rociorey/cci-2020/blob/main/Joel%20Lecture%20Exercise%201.png)
+
+The first exercise was about using the console.log function and assigning variables. 
+
+Here, Joel showed us how he told the code to print out "hello, joel!" by writing 
+
+_**console.log("hello, joel!");**_
+
+He then explained how to assign variables to mean specific things with the command 
+
+**_let x = 5;_**
+
+And how you can do different maths operations with code, like
+
+**_let y = x+7;_**
+
+and then using the console.log() command to print out the answer: of x+7, which is 12
+
+### Building Operations and Strings
+
+![](https://github.com/rociorey/cci-2020/blob/main/Joel%20Lecture%20Exercise%202.png)
+
+In this exercise, Joel taught us how to use console.log() to build more operations. Using numbers, he showed us how code builds on top of itself:
+
+**_let x=5;_**
+
+**_x = x + 1_**
+
+**_6_**
+
+**_x = x + 1_**
+
+**_7_**
+
+And how you can use console.log() to build the sentence "some text is here"
+
+### Printing Different Attributes (properties) of Strings
+
+![](https://github.com/rociorey/cci-2020/blob/main/Joel%20Lecture%20Exercise%203.png)
+
+![](https://github.com/rociorey/cci-2020/blob/main/Joel%20Lecture%20Exercise%204.png)
+
+In these last two exercises, Joel explained how to use console.log() to print different attributes, or properties, of strings.
+
+Here, Joel defined two sentences
+
+**_let str = I like to eat pickles";_**
+
+and
+
+_**let funkystring = "I like to eat apples";**_
+
+The reason the strings have different names is just so that the computer can tell them apart: they don't have any special significance. Joel then used these commands:
+
+_**console.log(str.length);**_
+
+The command for str.length gave him the exact amount of characters in the "I like to eat pickles" sentence. The second command is a bit trickier:
+
+**_let pos = funkystring.indexOf("eat");_**
+
+**_console.log(pos);_**
+
+Joel first defined what he wanted the computer to find, the word "eat", and then asked the computer to find and print it with the console.log() command.
 
 ## Important:
 
@@ -229,6 +295,8 @@ You CANNOT define two different things under the same variable
 Basically, computers just remember things, and they change what they remember with different commands
 
 All lines in javascript must end in a semicolon so the computer knows the line has ended
+
+When something shows up as undefined, it means the system has logged it properly
 
 
 # End of Lecture Definitions:
