@@ -20,3 +20,7 @@
 [Computing course YT playlist by Crush Course](https://www.youtube.com/watch?v=tpIctyqH29Q&list=PLH2l6uzC4UEW0s7-KewFLBC1D0l6XRfye)
 
 [Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
+
+## Machine Learning
+[Moral Machine website](https://www.moralmachine.net/)
+[Article about the problem of AI classifying images](https://www.excavating.ai/)
