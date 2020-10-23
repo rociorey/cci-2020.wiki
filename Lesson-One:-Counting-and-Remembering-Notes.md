@@ -218,4 +218,48 @@ Can also use control or command i
 ### What you can do with it
 With the Javascript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
 
+Important:
+You CANNOT define two different things under the same variable
+Basically, computers just remember things, and they change what they remember with different commands
+All lines in javascript must end in a semicolon so the computer knows the line has ended
 
+
+# End of Lecture Definitions:
+[Data Type](https://en.wikipedia.org/wiki/Data_type ) = An attribute of data which tells the computer how to use that data. It also constrains the values that a variable or function might have, based on what the data type is.
+
+[Int](https://en.wikipedia.org/wiki/Integer_(computer_science) ) = Short for integer. This is a data type that represents any whole number, and in a computer, it is often represented as binary digits, or bits 
+
+[String](https://en.wikipedia.org/wiki/String_(computer_science) ) = a sequence of characters (chars) which is considered to be a one-dimensional array. You can change strings with different modifiers in code. 
+
+Float =
+
+Array (list =
+
+Vector =
+
+Bool =
+
+Queue = 
+
+Char = 
+
+# End of Lecture Number Videos: 
+
+[The Powers of Ten](https://www.youtube.com/watch?v=0fKBhvDjuy0) A visual representation of distance, variables, and what it means to add a zero 
+
+[How Big is Graham’s Number?](https://www.youtube.com/watch?v=GuigptwlVHo): A visual description of Graham’s (really really really really really really really really) big number
+
+# Fun Facts!
+
+What is the biggest number you can count to on your fingers?
+
+641023
+
+What about with your fingers and your toes?
+
+Over 1,000,000
+
+
+Resources
+
+[Full Lecture](https://jgl.github.io/CCIDiploma-AutumnWinter2020/slides/lecture_01.html#11)
