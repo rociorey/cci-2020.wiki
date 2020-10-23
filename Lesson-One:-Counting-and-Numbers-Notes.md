@@ -1,0 +1,192 @@
+# What is Counting?
+
+Counting is when you use groups of symbols to represent quantities or amounts.
+The most important thing to remember is that the graphic symbols we use to represent numbers are literally just that: symbols. The symbols do not inherently mean the numbers themselves. For example, the following symbols: 368, only mean the number three hundred and sixty-eight because someone said that 3 means three, 6 means six, and 8 means eight.
+
+
+# Decimal Vs. Unary Systems
+
+
+|Decimal (Base 10)|	Unary (Base One)|
+|-----------------|---------------------|
+|1	|I|
+|2	|II|
+|3	|III|
+|4	|IIII|
+|5	|IIIII|
+|6	|IIIIII|
+|7	|IIIIIII|
+
+
+
+Decimal numbers require you to memorise 10 different symbols: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. But they are very good at expressing large numbers. Unary only requires you to know one symbol: I. This makes it great for communication, but hard to use for larger numbers.
+
+
+# The Counting Principle Using Decimal Numbers: 
+
+It is often very important for us to count up to very high numbers. The decimal system is based on these 10 digits:
+
+**0, 1, 2 ,3, 4, 5, 6, 7, 8, 9**
+
+But once we get to 9, we can’t  express any new number by using only one symbol. We need to change the symbol in some way to make sure other people know it means a different number. You can’t just say “the symbol 9 means nine” and then turn around and say “well no, in this context, the symbol 9 now means twenty-six”. 
+
+So what now? We add a symbol!
+
+**10, 12, 13…97, 98, 99**
+
+And again! Every time we have expressed all possible values with the amount of symbols we have, we add another symbol and the "places" go up.
+
+**100, 101, 102, 103, etc.**
+
+
+# Counting with the Binary System
+
+Binary is a number system which uses a base of 2 instead of 10, like the decimal system. It uses two symbols: circle and line, or 0 and 1 (off and on, nothing and something,  ⃝ |)
+
+|DECIMAL|BINARY	|NOTES FOR BINARY COUNTING|
+| ------| ------|---------------------------------------------------|
+|0	|0	||
+|1	|1	|Ok, so here, we ran out of numbers, let’s add one. |
+|2	|10	|Now we have 4 options: 00, 01, 10, 11. Two are discounted immediately: 00=0 and 01=1. Now we have to order the other two from smallest to largest.|
+|3	|11	|Ok, so here, we ran out of numbers! Let’s add one.|
+|4	|100	|8 options: 000, 001, 010, 011, 100, 101, 110, 111|
+|5	|101	||
+|6	|110	||
+|7	|111	|Ok, so here, we ran out of numbers, let’s add one.|
+|8	|1000	|16 options: 0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, 1001, 1010,1011, 1100, 1101, 1110, 1111|
+|9	|1001	||
+|10	|1010	||
+|11	|1011	||
+|12	|1100	||
+|13	|1101	||
+|14	|1110	||
+|15	|1111	|Ok, so here, we ran out of numbers, let’s add one.|
+|16	|10000	||
+|17	|10001	||
+|18	|10010	||
+|19	|10011	||
+|20	|10100	||
+|21	|10101	||
+|22	|10110	||
+|23	|10111	||
+|24	|11000	||
+|25	|11001	||
+|26	|11010	||
+|27	|11011	||
+|28	|11100	||
+|29	|11101	||
+|30	|11110	||
+|31	|11111	|Ok, so here, we ran out of numbers! Let’s add one.|
+|32	|100000	||
+
+
+## Counting Tips: 
+
+Nothing Something is always less than Something Something.
+
+100:  Something Nothing Nothing
+
+101: Something Nothing Something
+
+110: Something Something Nothing
+
+111: Something Something Something
+
+## Place Number:
+
+Remember, WHERE the something appears is important: anything to the right adds value, just like in decimal
+
+0001 = 1
+
+001000 = 1,000
+
+## Logic Tip:
+If you have four spaces and you have to make numbers in ascending order using only the symbols 1 and 0, which combinations of numbers can you make? How can you put them in ascending order?
+
+0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, 1001, 1010,1011, 1100, 1101, 1110, 1111
+
+# Binary Counting and Why it Matters
+
+We add a symbol to decimal numbers every time we reach a new power of 10. Which ever power we are on is the amount of zeros we have. So 100 = 10^2, 1000 = 10^3, and so on.
+
+| Decimals | Power of 10 |
+| ---------| ----------- |
+|10    |10^1|
+|100	|10^2|
+|1000	|10^3|
+|10000	|10^4|
+|100000	|10^5|
+|1000000	|10^6|
+|10000000	|10^7|
+|100000000	|10^8|
+|1000000000	|10^9|
+|10000000000	|10^10|
+
+
+The system works exactly the same in binary. As soon as we have to add a number, we’ve reached a new power of two. But what those powers of two  equal are super important for computing, because these numbers are the basic units of how we structure computer data. One of these units of two is called a “bit”
+
+
+|Binary	|Power of 2|Powers Equal| Use in Computing|
+|-------|----------|------------|-----------------|
+|10	|2^1	|2	|2 bits or Binary Digit|
+|100	|2^2	|4	|4 bits = 1 nibble|
+|1,000	|2^3	|8	|8 bits = 1 Byte|
+|10,000	|2^4	|16	||
+|100,000	|2^5	|32	||
+|1,000,000	|2^6	|64	||
+|10,000,000	|2^7	|128	||
+|100,000,000	|2^8	|256	||
+|1,000,000,000	|2^9	|512	||
+|10,000,000,000	|2^10	|1,024	|1,024 Bytes = 1 Kilobyte (KB)|
+|100,000,000,000	|2^11	|2,048	||
+|1,000,000,000,000	|2^12	|4,096	||
+|10,000,000,000,000	|2^13	|8,192	||
+|100,000,000,000,000	|2^14	|16,384	||
+|1,000,000,000,000,000	|2^15	|32,768	||
+|10,000,000,000,000,000	|2^16	|65,536	||
+|100,000,000,000,000,000	|2^17	|131,072||	
+|1,000,000,000,000,000,000	|2^18	|262,144||	
+|10,000,000,000,000,000,000	|2^19	|524,288|	|
+|100,000,000,000,000,000,000	|2^20	|1,048,576|	1,048,576 Bytes = 1 Megabyte (MB)|
+
+Computers use binary to represent everything in memory. Binary is very well suited to computers because they work with electricity, so the easiest thing for them to work with is on and off switches. The two numbers in binary are just that: 1 and 0 or on and off.
+
+## Key Definitions:
+
+Bit: Binary Digit
+
+Byte: Eight Bits
+
+Kilobyte: 1,024 (2^10) bytes
+
+Megabyte:  1,048576 (2^20) bytes
+
+
+
+# Storing Data on Computers
+
+We store data on our computers using data types. Data types are different ways of storing numbers and words in computers, which can either be stored as fixed values (constants) or values that can change (variables).
+
+These are some different data types:
+
+* Whole numbers
+* * Also called integers or ints.
+* * 0,1,2,3,4 -6,9887
+
+* Numbers Between Integers
+* * Called floating points or floats
+* * 3.142 or -5.6857
+
+* Characters
+* * Way you can store individual characters of the alphabet
+* * Also called chars
+* * Two systems:
+* * * ASCII – Used for English Latin alphabet system
+* * * Unicode - Broader system across languages and emojis
+* Strings
+* * Ways to store words
+* * Basically just a list of chars
+* * Also called arrays
+* * Strings are one dimensional arrays
+
+Numbers have to be stored in certain amounts of memory. If these numbers get too big or negative or precise, the computer can run out of memory to store them, or overflow. Overflow is very, very bad.
