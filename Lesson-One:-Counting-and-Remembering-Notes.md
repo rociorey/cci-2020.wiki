@@ -218,13 +218,19 @@ Can also use control or command i
 ### What you can do with it
 With the Javascript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
 
-Important:
+# Example of Javascript Console, Strings, and Modifications:
+
+## Important:
+
 You CANNOT define two different things under the same variable
+
 Basically, computers just remember things, and they change what they remember with different commands
+
 All lines in javascript must end in a semicolon so the computer knows the line has ended
 
 
 # End of Lecture Definitions:
+
 [Data Type](https://en.wikipedia.org/wiki/Data_type ) = An attribute of data which tells the computer how to use that data. It also constrains the values that a variable or function might have, based on what the data type is.
 
 [Int](https://en.wikipedia.org/wiki/Integer_(computer_science) ) = Short for integer. This is a data type that represents any whole number, and in a computer, it is often represented as binary digits, or bits 
@@ -260,6 +266,6 @@ What about with your fingers and your toes?
 Over 1,000,000
 
 
-Resources
+# Resources
 
 [Full Lecture](https://jgl.github.io/CCIDiploma-AutumnWinter2020/slides/lecture_01.html#11)
