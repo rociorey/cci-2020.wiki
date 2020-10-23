@@ -220,6 +220,8 @@ With the Javascript Console, you can write and print commands. The code for this
 
 # Example of Javascript Console, Strings, and Modifications:
 
+
+
 ## Important:
 
 You CANNOT define two different things under the same variable
