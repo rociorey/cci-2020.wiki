@@ -237,17 +237,17 @@ All lines in javascript must end in a semicolon so the computer knows the line h
 
 [String](https://en.wikipedia.org/wiki/String_(computer_science) ) = a sequence of characters (chars) which is considered to be a one-dimensional array. You can change strings with different modifiers in code. 
 
-Float =
+[Float](https://computersciencewiki.org/index.php/Float) = Also called a floating point number, these values have decimal points and are used to represent any number between integers (3.14, 2.98, etc.)
 
-Array (list =
+[Array (list)](https://en.wikipedia.org/wiki/Array_data_structure#:~:text=In%20computer%20science%2C%20an%20array,one%20array%20index%20or%20key.) = An array is a series of numbers or values, and can be used to implement other data structures, like lists and strings.
 
-Vector =
+[Vector](https://www.techopedia.com/definition/22817/vector-programming) = A dynamic kind of one-dimensional array. This data type is used to store or collect information and can be easily expanded.
 
-Bool =
+[Bool](https://en.wikipedia.org/wiki/Boolean_data_type) = Also called a Boolean. This data type can only have a true or false answer, and it usually used in conditional statements, which are statements that just ask for a true or false answer (for example, is the answer to x+1<3, yes or no)
 
-Queue = 
+[Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)#:~:text=In%20computer%20science%2C%20a%20queue,other%20end%20of%20the%20sequence.) = A list of values that are held in a specific order, just like a real queue. This is used for values that need to be held in a specific place or things like names in sign up sheets, which are held in a specific order until they are processed. These also have no specific container amount, meaning they can be super long, super short, or have new items placed in front or behind them in the queue.
 
-Char = 
+[Char](https://en.wikipedia.org/wiki/Character_(computing))= Short for character. This data type stores a specific symbol, like a letter, and can be used in strings and other data types.
 
 # End of Lecture Number Videos: 
 
@@ -268,4 +268,8 @@ Over 1,000,000
 
 # Resources
 
-[Full Lecture](https://jgl.github.io/CCIDiploma-AutumnWinter2020/slides/lecture_01.html#11)
+[Full Lecture](https://ual.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=da1e7db4-25c9-4fac-8b49-ac5700e6c40b&start=undefined)
+
+[Full Lecture Slides](https://jgl.github.io/CCIDiploma-AutumnWinter2020/slides/lecture_01.html#11)
+
+[Full List of Javascript Basics](https://github.com/processing/p5.js/wiki/JavaScript-basics)
