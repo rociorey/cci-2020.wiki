@@ -1,1 +1,1 @@
-## Notes + clarifications from Unit 1 lectures
+## Notes + clarifications of Unit 1 lectures
