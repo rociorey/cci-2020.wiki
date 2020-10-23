@@ -1,6 +1,6 @@
 # What is Counting?
 
-Counting is when you use groups of symbols to represent quantities or amounts.
+[Counting](https://en.wikipedia.org/wiki/Counting) is when you use groups of symbols to represent quantities or amounts.
 The most important thing to remember is that the graphic symbols we use to represent numbers are literally just that: symbols. The symbols do not inherently mean the numbers themselves. For example, the following symbols: 368, only mean the number three hundred and sixty-eight because someone said that 3 means three, 6 means six, and 8 means eight.
 
 
@@ -170,23 +170,52 @@ We store data on our computers using data types. Data types are different ways o
 These are some different data types:
 
 * Whole numbers
-* * Also called integers or ints.
-* * 0,1,2,3,4 -6,9887
+  * Also called integers or ints.
+  * 0,1,2,3,4 -6,9887
 
 * Numbers Between Integers
-* * Called floating points or floats
-* * 3.142 or -5.6857
+  * Called floating points or floats
+  * 3.142 or -5.6857
 
 * Characters
-* * Way you can store individual characters of the alphabet
-* * Also called chars
-* * Two systems:
-* * * ASCII – Used for English Latin alphabet system
-* * * Unicode - Broader system across languages and emojis
+  * Way you can store individual characters of the alphabet
+  * Also called chars
+  * Two systems:
+    * ASCII – Used for English Latin alphabet system
+    * Unicode - Broader system across languages and emojis
 * Strings
-* * Ways to store words
-* * Basically just a list of chars
-* * Also called arrays
-* * Strings are one dimensional arrays
+  * Ways to store words
+  * Basically just a list of chars
+  * Also called arrays
+  * Strings are one dimensional arrays
 
 Numbers have to be stored in certain amounts of memory. If these numbers get too big or negative or precise, the computer can run out of memory to store them, or overflow. Overflow is very, very bad.
+
+# Brief Introduction to Javascript
+
+### What is Javascipt?
+
+Javascript is a programming language you can use to make web pages interactive. It first appeared in 1995, when its developer invented it in 10 days. You can create things like web applications, animations and VR with Javascript, and it is the most in-demand language for programmers
+
+### Using Javascript
+
+Javascript is one of the three languages that make up the modern web: HTML, CSS, and Javascript
+
+You can use Javascript directly within webpages, but also within <script> tags
+
+## The Javascript Console
+
+### How to get to it
+
+Firefox - Browser -> Tools -> Web Console
+
+Chrome – View -> Developer -> Javascript console
+
+Can also use control or command i
+
+
+
+### What you can do with it
+With the Javascript Console, you can write and print commands. The code for this is Console.log, which prints your functions. Functions are a way to package a bunch of smaller commands within a larger command
+
+
