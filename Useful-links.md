@@ -27,3 +27,5 @@
 [Article about the problem of AI classifying images](https://www.excavating.ai/)
 
 [Teachable Machine by Google](https://teachablemachine.withgoogle.com/): web-based tool to train a computer to recognise your own images, sounds, & poses.
+
+[The Coding Train ml5.js YT playlist](https://www.youtube.com/watch?v=jmznx0Q1fP0&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
