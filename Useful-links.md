@@ -25,3 +25,5 @@
 [Moral Machine website](https://www.moralmachine.net/) : platform questioning the moral of decisions taken by machines
 
 [Article about the problem of AI classifying images](https://www.excavating.ai/)
+
+[Teachable Machine by Google](https://teachablemachine.withgoogle.com/): software to train a computer to recognise your own images, sounds, & poses.
