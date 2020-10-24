@@ -22,6 +22,6 @@
 [Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
 
 ## Machine Learning
-[Moral Machine website](https://www.moralmachine.net/)
+[Moral Machine website](https://www.moralmachine.net/) : platform questioning the moral of decisions taken by machines
 
 [Article about the problem of AI classifying images](https://www.excavating.ai/)
