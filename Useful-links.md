@@ -8,6 +8,9 @@
 [What is a websocket YT video](https://www.youtube.com/watch?v=vQjiN8Qgs3c)
 
 ## Javascript
+
+[JavaScript basic syntax](https://github.com/processing/p5.js/wiki/JavaScript-basics#variables)
+
 [Notes to learn JavaScript/P5.js by Allison Parrish](https://creative-coding.decontextualize.com/?fbclid=IwAR1SI3BRhZP8ohJ9WoxnCOezlhJ8tLD4DR4K1qR9Ee4WFLNd7LUSdmYg9RY)
 
 [JavaScript syntax](https://www.w3schools.com/js/js_syntax.asp?fbclid=IwAR190YYZH2wdoq8K04ykekSeGNVnSY4gAtA1LWG0OAHSeLwSGyecuvRWia0)
