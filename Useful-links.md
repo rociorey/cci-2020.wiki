@@ -32,3 +32,6 @@
 [Teachable Machine by Google](https://teachablemachine.withgoogle.com/): web-based tool to train a computer to recognise your own images, sounds, & poses.
 
 [The Coding Train ml5.js YT playlist](https://www.youtube.com/watch?v=jmznx0Q1fP0&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+
+## Physical Computing
+[Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
