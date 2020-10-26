@@ -7,6 +7,9 @@
 
 [What is a websocket YT video](https://www.youtube.com/watch?v=vQjiN8Qgs3c)
 
+## Creative Coding
+[Awesome Creative Coding github wiki](https://github.com/terkelg/awesome-creative-coding)
+
 ## Javascript
 
 [JavaScript basic syntax](https://github.com/processing/p5.js/wiki/JavaScript-basics#variables)
