@@ -35,3 +35,6 @@
 
 ## Physical Computing
 [Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
+
+## Meditation
+[The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
