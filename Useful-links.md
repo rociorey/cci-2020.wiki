@@ -38,3 +38,6 @@
 
 ## Meditation
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
+
+## Games
+[Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
