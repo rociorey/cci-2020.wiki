@@ -52,3 +52,6 @@
 
 ## General knowledge
 [Wait but Why website](https://waitbutwhy.com/)
+
+## Maths
+[BetterExplained website](https://betterexplained.com/)
