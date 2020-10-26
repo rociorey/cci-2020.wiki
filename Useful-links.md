@@ -49,3 +49,6 @@
 
 ## Design
 [Programming Design Systems](https://programmingdesignsystems.com/)
+
+## General knowledge
+[Wait but Why website](https://waitbutwhy.com/)
