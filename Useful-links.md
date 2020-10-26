@@ -46,3 +46,6 @@
 
 ## Games
 [Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
+
+## Design
+[Programming Design Systems](https://programmingdesignsystems.com/)
