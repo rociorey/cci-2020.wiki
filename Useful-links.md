@@ -24,6 +24,8 @@
 
 [P5.js 2020 Showcase](https://showcase.p5js.org/#/2020-All)
 
+[Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
+
 ## Computing History
 [Computing course YT playlist by Crush Course](https://www.youtube.com/watch?v=tpIctyqH29Q&list=PLH2l6uzC4UEW0s7-KewFLBC1D0l6XRfye)
 
