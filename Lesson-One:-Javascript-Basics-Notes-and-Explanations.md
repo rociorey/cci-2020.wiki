@@ -10,6 +10,9 @@ JavaScript is a programming language you can use to make web pages interactive. 
 
 A programming language is a way that we can write instructions that a computer will understand. Each one is good at different things, which is why we use a language like JavaScript for interaction and HTML for websites. 
 
+
+***
+
 These are the three main languages we use on websites:
 
 _HTML: Website skeleton, responsible for text and content_
@@ -17,6 +20,8 @@ _HTML: Website skeleton, responsible for text and content_
 _CSS: Website cosmetics, responsible for making everything look nice_
 
 _JavaScript: Website interactivity, responsible for sign-ins, animations, buttons, etc._
+
+***
 
 A lot of languages use similar principles, but the way the rules are written change according to which language you use. 
 
