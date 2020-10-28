@@ -141,8 +141,13 @@ var anArray = [ | "Sun",| 10,| True, | "Orange"| ]; |
 
 If you want to reference a specific element in your array you do this:
 
-`anArray[3]; //This returns Orange`
-`anArray[1]; //This would return 10`
+`anArray[3]; 
+
+//This returns Orange`
+
+`anArray[1]; 
+
+//This would return 10`
 
 Arrays are very flexible because you can add and remove elements from an array once it's been declared. This means you can switch up the order of elements or add more stuff. But that also means that your elements change index numbers:
 
@@ -203,9 +208,13 @@ To create an object, you give it a name that tells you what kind of information 
 Then you place an equals sign and a curly bracket next to the name. On the next line, you start placing the different key/value lines that belong to that object. 
 
 `  title: "The Philosophy of Software; Code and Mediation in the Digital Age",`
+
   `author: "David M Berry",`
+
   `publisher: "Palgrave",`
+
   `date: "2011",`
+
   `pages: 200`
 
 When you’re done listing, you put a closing curly bracket and a semicolon.
@@ -265,157 +274,233 @@ Some of the operators are:
 
 ## Arithmetic - The ones for maths
 
-|Name| Function| 
+|Name| Function| Example |
+|---- | ------- | ------ |
+|Add      |  +|  e.g.   1 + 1; // 2
+|Subtract |  - | e.g.   7 - 3; //4
+|Multiply |  * | e.g.   2 * 2; // 4
+|Divide |    / | e.g.   8 / 5; // 1.6
+|Modulus|    % | e.g.  12 % 5; // 2 (it is the remainder of a division) |
+|Incriment|  ++||
+|Decriment|  --||
 
-Add        +  e.g.   1 + 1; // 2
-Subtract   -  e.g.   7 - 3; //4
-Multiply   *  e.g.   2 * 2; // 4
-Divide     /  e.g.   8 / 5; // 1.6
-Modulus    %  e.g.  12 % 5; // 2 (it is the remainder of a division)
-Incriment  ++
-Decriment  --
 
+## Assigment - The ones that tell the computer which variables mean which values
 
-Assigment - The ones that tell the computer which variables mean which values
+|Example| Outcome|
+|-------|--------|
+|var x = 5;| // the value in x is 5;|
+|var y = 12| //the value in y is 12;|
+|var z = x + y| //the value in z is 17;|
 
-var x = 5; // the value in x is 5;
-var y = 12 //the value in y is 12;
-var z = x + y //the value in z is 17;
+## Comparison - The ones that compare different values
 
-Comparison - The ones that compare different values
+### Example data set
 
-//If four variables are created and given values 
-//(the = is not a comparison operator it is it an 
-//assignment operator)
 var x = 12;
+
 var y = 10;
+
 var z = 12;
+
 var a = "12";
 
-//Equality operator (=)
-x == y; //false
+### Equality Operator
+
+x == y; //false 
 x == z; //true
 x == a; //true
 
-//Strict equality operator (===)
+###Strict equality operator (===)
+
 x === a; //False
 
-//Inequality operator
+//Inequality operator (!==)
+
 x != y; //true
+
 x != z; //false
+
 x != a; //false
+
 x !== a; //true
 
 
-What are Functions?
+# What are Functions?
 
-What Are Functions?
+## What Are Functions?
+
 Functions are small enclosed sections of code that do something specific. They can perform an action or return a value. 
-How do we write JavaScript Functions?
+
+## How do we write JavaScript Functions?
+
 There a few different ways to write functions in JavaScript. One way is to do this:
 
 This example starts by using the function keyword or function declaration, which is what you say to let the computer know it’s a function. 
-function 
+
+`function`
+
 Then, you write the function name. In this case, it’s the add function, and you can use that name so you can call the function in your code. 
-function add
+
+`function add`
+
 After that, you write the arguments. These are values that you can pass to the function that it can use. 
-function add(a, b){
+
+`function add(a, b){`
+
 Keep in mind that a function doesn't need to have arguments, if there aren't any you just have empty smooth braces. 
-function()
+
+`function()`
+
 So now we’ve told the computer to open a function. To actually write what we need to do, we need to use curly braces to open the body of the function and close it again. The code carried out by the function is between these braces.
-function add(a, b){
+
+`function add(a, b){
 
    var c = a + b;
+
    return c;
    
-}
+}`
+
 This function returns a value based on what you asked it to do. In this case, we asked it to add “a” and “b”. When you call this function, you have to assign a new variable to the answer it gives you. Here, we used “c”. What that basically amounts to is just telling the function that “a” + “b” = c
-   var c = a + b;
-   return c;
+
+`   var c = a + b;
+
+   return c;`
 
 However, before we finish up here, we need to know what a and b stand for. In order to tell the computer what it even needs to be adding, we write what the variables are in this format. The numbers in the brackets correspond to the letters a and b, so a = 7  and b = 8
-var addUp = add(7,8);
+
+`var addUp = add(7,8);`
+
 So all together now, the full calling of the function looks like this:
-var addUp = add(7,8);
+
+`var addUp = add(7,8);
 
 function add(a, b){
 
    var c = a + b;
+
    return c;
    
-}
+}`
 
 
-What are Arrow Functions?
+## What are Arrow Functions?
+
 Arrow functions were introduced in ES6. They are basically a more compact way of writing anonymous functions. Anonymous functions are functions which do not have a specific identifier. They can only be called once or a limited amount of times, and are used as part of larger functions.
-var add = function(x, y) {
+
+`var add = function(x, y) {
+
   return x * y;
-};
+
+};`
 
 Instead of writing that, we can write it much more simply using ES6
 
-// ES6
-const add = (x, y) => { return x * y };
+`// ES6
+const add = (x, y) => { return x * y };`
 
-What is console.log()?
+# What is console.log()?
 
-What is console.log()?
+## What is console.log()?
+
 console.log(); is a JavaScript function that prints whatever is inside the brackets on the Javascript console. The Javascript console is one of the development tools on websites and browsers (See Joel’s lecture from week one for notes on how to access it). You can print a lot of things with console.log, including text, number or an array. 
 
-Why do we use console.log()?
+## Why do we use console.log()?
+
 Console log is really useful when developing an application because you can use it to check if a function is working properly. 
 
 When you write the console.log() command under a function, if the function is working, it will send you a specific message that you can see on the JavaScript Console. 
 
 For example, you can write this in your code:
 
-      function log(){
+```
+     function log(){
+
         console.log('this is a console log');
-      }
+
+      } 
+```
+
 And when you go into the JavaScript console, if the function is working, you should be able to see the message:
-this is a console log
+
+`this is a console log`
 
 You can also use it to call numbers. So for example, if you called this function, you could console log the return value that is stored in the variable addUp:
+
+```
 //function
+
 let addUp = add(12,3);
 
 //console.log()
+
 console.log(addUp);
+```
 
 In the console you should be able to see the return value of the addUp, so 15.
 
 You can also chain link things in the console, which is also called concatenation. This means you can ask the console log to tell you what you are seeing For example, instead of just writing a number with no context for the previous example, you can ask:
+
+```
 console.log("This is the return value of addUp(12, 3) " + addUp);
+
+```
+
 And receive the result:
+
+```
 This is the return value of addUp(12, 3) 15
+```
 
 
-What is Scope?
+# What is Scope?
+
 The scope of an element is where the code can access, see, and use that element. So for example, if you create a variable inside a function, that variable only works inside that function, and if you try to use it outside that specific function, you will get an error message. 
+
+```
 function num(){
+
   var x = 5;
+
   console.log(x); 
+
 }
+```
+
 So in this example, x = 5 only works inside this num() function.
 
 If you create a variable without the var keyword it becomes a global variable. This can also cause an error because other code that you thought was out of the scope of that variable could change it.
+
 So when you write a function, these two x variables are different. The computer might override the x = 5 variable below with an x = 10 variable because it thinks it’s the same thing.
+
+```
 var x = 10;
 
 function num(){
+
   var x = 5;
+
   console.log(x); 
+
 }
+
 console.log(x); //10
+
 console.log(num());
 
-Exercise!
+```
+
+### Exercise!
+
 Copy the contents of 02_functions.html into index.html, read through the code, see the results on the screen and make the suggested changes.
 
 
-Expressions and Statements
+#Expressions and Statements
 
 Expressions are any piece of code that the computer can use to return a value to you. For example:
+
+```
 10;
 
 23 + 109;
@@ -426,22 +511,37 @@ Expressions are any piece of code that the computer can use to return a value to
 
 9 < 10; //This evaluates to true as 9 is less than 10
 
+```
+
 A statement is code to perform an action, such as creating a variable or function. It's when you are asking for something to happen.
+
 You should add a semi colon at the end of a statement, like in these examples;
+
+```
 var temp = 10;
 
 add(325, 21);  
+```
 
-Conditional Statements
+# Conditional Statements
+
 In JavaScript, code can be executed in different ways. For example, it can be activated when someone clicks on an HTML element on a website. It can also be activated when a particular thing happens, for example if a certain value is equal to another. To let the code know what it should do when it finds these certain values, we have to use conditional statements.
-How do we Use Conditional Statements?
-There are different types of conditional statements including if statements, if/else statements and if/else, else statements. Conditional statements basically just tell the computer what to print/do/say when it reaches a certain value. 
+
+## How do we Use Conditional Statements?
+
+There are different types of conditional statements including if statements, if/else statements and if/else, else statements. 
+
+Conditional statements basically just tell the computer what to print/do/say when it reaches a certain value. 
+
 For example:
+
+```
 var day = "Wednesday";
 
 if(day === "Sunday"){
   console.log("Happy " + day);
 } 
+```
 
 There would be nothing logged to the console because the code sees that the day is equal to Wednesday, not Sunday.
 
@@ -449,11 +549,13 @@ However, we don’t have to write an entirely new conditional statement for ever
 
 For example:
 
+```
 if(day === "Sunday"){
   console.log("Happy Sunday");
 } else {
   console.log("Today is not Sunday, happy " + day);
 } 
+```
 
 Like the code we had before, the day is still Wednesday. So using this else statement, the console log would write “today is not Sunday, happy Wednesday” 
 
@@ -461,6 +563,7 @@ You can do something similar with a chain of else statements. These are statemen
 
 For example:
 
+```
 if(day === "Sunday"){
   console.log("Happy Sunday");
 } else if (day === "Saturday"){
@@ -468,31 +571,53 @@ if(day === "Sunday"){
 } else {
   console.log("It's not the weekend yet");
 }
+```
 
 For this chain of else statements, we first asked the computer to check if the day was Sunday and if it was, to print “Happy Sunday”. Next, we added an else if statement that told the computer to check if it was Saturday. If it was, we told it to print out “ Yay, it’s Saturday!” Lastly, we added an else statement that tells the computer if there’s any other value than Saturday or Sunday, print “It’s not the weekend yet”.
 
-How do we use Syntax in Conditional Statements?
+## How do we use Syntax in Conditional Statements?
+
 There are three ways to use equals signs, and they all mean different things. 
+
 When you use one equals sign, you assign a value to a variable:
-var day = "Wednesday";
+
+`var day = "Wednesday";`
+
 When you use two equals signs, you are asking if the value is equal. So in this case, both of these values are 12, even though one is a number and one is a string.
+
+```
 var z = 12;
 var a = “12”;
 Z == a //true
+```
+
 When you use three equals signs, you are asking if the value and the type is equal. So in this case, these two statements are not equal because even though they are the same number, they are different types.
+
+```
 var z = 12;
 var a = “12”;
 z === a //false
+```
 
-How do we Check Values in Conditional Statements?
+# How do we Check Values in Conditional Statements?
+
 You can also check more than one value in a single line. For example, you could check if it's the week or the weekend by using the || symbol between two values.
+
+```
 if(day === "Saturday" || day === "Sunday"){
   console.log("It's the weekend, its " + day);
 } else {
   console.log("It's a weekend day, its " + day);
 }
-You can also use && to check if the day has two values, for example if a day of the week is both Saturday and Sunny. You can also use !== to check if one value doesn't equal another. 
+```
+
+You can also use && to check if the day has two values, for example if a day of the week is both Saturday and sunny. 
+
+You can also use !== to check if one value doesn't equal another. 
+
 You can also check if a value is greater than >, less than <, greater or equal to >==, or less than or equal to <==, for example:
+
+```
 var x = 14;
 
 if (x < 14){  //In this case false
@@ -512,71 +637,113 @@ if( x >= 14){ //This is true
 }
 
 In these cases, because the console.log is instructed to print (x), it only prints x if it is true.
+```
 
-Loops
+# Loops
+
 Loops are commands you can use when you want a function to keep going until you reach a certain value. The loop will keep looping until a condition becomes true or false. This can be useful to create a counter or to check through an array. 
+
 In JavaScript there are two kinds of loops: for loops and while loops.
-For Loops
+
+## For Loops
+
 In a for loop, the loop starts with the “for” function. In the example below, there are three arguments in the function var i = 0, i < 10, and i++. 
+
+```
 for(var i = 0; i < 10; i++){
+
   console.log(i); //the console will write 10 lines from 0 to 9
+
 }
+```
 
 What this means is that there is an original variable value: var i = 0. 
+
 Then there is a boolean (true or false) condition that checks if i is less than 10: i < 10.
+
 Then there is a command which adds 1 to the value of the variable “i” every time the loop runs: i++.
+
 This means that the loop starts counting “i” the first time it runs, and then it adds one and checks if i is less than 10. The loop keeps adding 1 until “i” becomes 10, and every time the loop runs, it prints the new “i” value (so, 1, 2, 3, 4, 5, 6, 7, 8, 9)
-While Loops
+
+## While Loops
+
 While loops work with a similar principle. The types of loops are used specifically for when we don’t know how long the loop will go on for.
+
+```
 var x = 0;
 
 while( x < 10){
+
   console.log(x);
+
   x++;
+
 }
+```
 
 https://techdifferences.com/differenece-between-for-and-while-loop.html
 
-Exercise!
+### Exercise!
+
 Copy the contents of 03_loops_conditionals.html into index.html, read through the code, see the results on the screen and make the suggested changes.
 
 
 
-Indira’s Coding Tips
+# Indira’s Coding Tips
 
-Write small pieces and test them frequently. If something isn't working, comment out the code and bring it back in line by line to see where the problem is.
-Remember to simplify and check
-Usually, if your code is really complicated, it’s probably the wrong solution
-Think about how you would write something without code. What is the logical progression of what you are trying to do? Once you have the logic, it’s easy to find the right syntax to learn it.
-Take breaks!!! If something isn’t working, take a breath and come back to it later
-Don’t be afraid to use sites like Stack Overflow, Mozilla, or P5.js tips. You won’t be able to remember everything, and there’s a huge community of coders out there who have written things to help you.
-Get a good list of resources you like to check and use those. One problem with finding answers on the internet is that they are not always right.
+1. Write small pieces and test them frequently. If something isn't working, comment out the code and bring it back in line by line to see where the problem is.
+2. Remember to simplify and check
+3. Usually, if your code is really complicated, it’s probably the wrong solution
+4. Think about how you would write something without code. What is the logical progression of what you are trying to do? Once you have the logic, it’s easy to find the right syntax to learn it.
+5. Take breaks!!! If something isn’t working, take a breath and come back to it later
+6. Don’t be afraid to use sites like Stack Overflow, Mozilla, or P5.js tips. You won’t be able to remember everything, and there’s a huge community of coders out there who have written things to help you.
+7. Get a good list of resources you like to check and use those. One problem with finding answers on the internet is that they are not always right.
 
 
 
-Examples
+## Examples
 
 Awwwards - Good animation examples
+
 The Carbonation
+
 1917 Film Site
+
 Jam3
+
 Star particles
+
 A tutorial to make the stars
+
 100,000 stars
+
 The making of 100,000 stars
+
 Particles
-Some JavaScript Libraries
+
+## Some JavaScript Libraries
 
 3D - Three.js
+
 3D - Babylon.js
+
 2D Animation simple components - mo.js
+
 SVG Animation - Vivus
+
 2D Animation - Greensocks
+
 Data Visualistions - D3.js
-References
+
+
+## References
 
 JavaScript basics
+
 How JavaScript is executed
+
 JavaScript intro
+
 Stack overflow
+
 Arrow functions
