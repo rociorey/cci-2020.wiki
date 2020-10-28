@@ -135,6 +135,8 @@ Syntax: Use square brackets to hold the contents of the array, and separate each
 
 Arrays work with a system of index numbers. What that means is that every item in an array has a number assigned to it, based on where it is in the queue. The index numbers start at 0, so the first element of the array is 0, the second is 1, etc. 
 
+`var anArray = ["Sun", 10, True, "Orange"];`
+
 var anArray = [ | "Sun",| 10,| True, | "Orange"| ]; |
 |--------------|--------|----|-------|--------|-----|
 |	Index Number	|0|	1|	2|	3|
@@ -156,11 +158,15 @@ Arrays are very flexible because you can add and remove elements from an array o
 
 So if you originally had this:
 
+`var anArray = ["Sun", 10, True, "Orange"];`
+
 var anArray = [ | "Sun",| 10,| True, | "Orange"| ]; |
 |--------------|--------|----|-------|--------|-----|
 |	Index Number	|0|	1|	2|	3|
 
 And changed it to this:
+
+`var anArray = ["Moon", "Sun", True, 10];`
 
 var anArray = [ | "Moon",| "Sun",| True, | 10| ]; |
 |--------------|--------|----|-------|--------|-----|
@@ -168,8 +174,10 @@ var anArray = [ | "Moon",| "Sun",| True, | 10| ]; |
 
 So even if you reference the same numbers as before, they’ll return different things:
 
-`anArray[3]; //This returns 10`
-`anArray[1]; //This would return “Sun”`
+```
+anArray[3]; //This returns 10
+anArray[1]; //This would return “Sun”
+```
 
 ## Arrays in JavaScript?
 
