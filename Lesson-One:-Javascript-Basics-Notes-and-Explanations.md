@@ -141,13 +141,16 @@ var anArray = [ | "Sun",| 10,| True, | "Orange"| ]; |
 
 If you want to reference a specific element in your array you do this:
 
-`anArray[3]; 
+```
+anArray[3]; 
 
-//This returns Orange`
+//This returns Orange
 
-`anArray[1]; 
+anArray[1]; 
 
-//This would return 10`
+//This would return 10
+
+```
 
 Arrays are very flexible because you can add and remove elements from an array once it's been declared. This means you can switch up the order of elements or add more stuff. But that also means that your elements change index numbers:
 
@@ -183,21 +186,27 @@ Objects work by storing values with a system called a key/value pair. A key/ val
 
 The way you write a key/value pair is by writing the key, then a colon, then the value in quotation marks, and then a comma if you want to add another value:
 
-`Key : “value”,`
+```
+Key : “value”,
 
-`Key : “value”`
+Key : “value”
+```
 
 So in practice:
 
-`  author: "David M Berry",`
+```
+author: "David M Berry",
 
-  `//Key : “value”,`
+//Key : “value”,
+```
 
 Or
 
-`  date: "2011",`
+```
+date: "2011",
 
-  `//Key : “value”,`
+//Key : “value”,
+```
 
 ## How Do You Structure an Object?
 
@@ -207,15 +216,17 @@ To create an object, you give it a name that tells you what kind of information 
 
 Then you place an equals sign and a curly bracket next to the name. On the next line, you start placing the different key/value lines that belong to that object. 
 
-`  title: "The Philosophy of Software; Code and Mediation in the Digital Age",`
+```
+ title: "The Philosophy of Software; Code and Mediation in the Digital Age",
 
-  `author: "David M Berry",`
+author: "David M Berry",
 
-  `publisher: "Palgrave",`
+publisher: "Palgrave",
 
-  `date: "2011",`
+date: "2011",
 
-  `pages: 200`
+pages: 200
+```
 
 When you’re done listing, you put a closing curly bracket and a semicolon.
 
@@ -223,19 +234,21 @@ When you’re done listing, you put a closing curly bracket and a semicolon.
 
 So all together now:
 
-`var book = {`
+```
+var book = {
 
-  `title: "The Philosophy of Software; Code and Mediation in the Digital Age",`
+title: "The Philosophy of Software; Code and Mediation in the Digital Age",
 
-  `author: "David M Berry",`
+author: "David M Berry",
 
-  `publisher: "Palgrave",`
+publisher: "Palgrave",
 
-  `date: "2011",`
+date: "2011",
 
-  `pages: 200`
+pages: 200
 
-`};`
+};
+```
 
 ## How can we Use Objects?
 
@@ -311,11 +324,11 @@ x == y; //false
 x == z; //true
 x == a; //true
 
-###Strict equality operator (===)
+### Strict equality operator (===)
 
 x === a; //False
 
-//Inequality operator (!==)
+### Inequality operator (!==)
 
 x != y; //true
 
@@ -354,19 +367,23 @@ Keep in mind that a function doesn't need to have arguments, if there aren't any
 
 So now we’ve told the computer to open a function. To actually write what we need to do, we need to use curly braces to open the body of the function and close it again. The code carried out by the function is between these braces.
 
-`function add(a, b){
+```
+function add(a, b){
 
    var c = a + b;
 
    return c;
    
-}`
+}
+```
 
 This function returns a value based on what you asked it to do. In this case, we asked it to add “a” and “b”. When you call this function, you have to assign a new variable to the answer it gives you. Here, we used “c”. What that basically amounts to is just telling the function that “a” + “b” = c
 
-`   var c = a + b;
+```
+  var c = a + b;
 
-   return c;`
+   return c;
+```
 
 However, before we finish up here, we need to know what a and b stand for. In order to tell the computer what it even needs to be adding, we write what the variables are in this format. The numbers in the brackets correspond to the letters a and b, so a = 7  and b = 8
 
@@ -374,7 +391,8 @@ However, before we finish up here, we need to know what a and b stand for. In or
 
 So all together now, the full calling of the function looks like this:
 
-`var addUp = add(7,8);
+```
+var addUp = add(7,8);
 
 function add(a, b){
 
@@ -382,23 +400,28 @@ function add(a, b){
 
    return c;
    
-}`
+}
+```
 
 
 ## What are Arrow Functions?
 
 Arrow functions were introduced in ES6. They are basically a more compact way of writing anonymous functions. Anonymous functions are functions which do not have a specific identifier. They can only be called once or a limited amount of times, and are used as part of larger functions.
 
-`var add = function(x, y) {
+```
+var add = function(x, y) {
 
   return x * y;
 
-};`
+};
+```
 
 Instead of writing that, we can write it much more simply using ES6
 
-`// ES6
-const add = (x, y) => { return x * y };`
+```
+// ES6
+const add = (x, y) => { return x * y };
+```
 
 # What is console.log()?
 
@@ -488,7 +511,6 @@ function num(){
 console.log(x); //10
 
 console.log(num());
-
 ```
 
 ### Exercise!
