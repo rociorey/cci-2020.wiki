@@ -4,7 +4,7 @@
 
 [References](https://github.com/rociorey/cci-2020/wiki/References)
 
-Glossary
+[Glossary](https://github.com/rociorey/cci-2020/wiki/Glossary)
 
 [Unit 1: Creative coding & Creative computing frameworks](https://github.com/rociorey/cci-2020/wiki/%5BUnit-1-%5D-Creative-Coding-&-Creative-Computing-Frameworks)
 
