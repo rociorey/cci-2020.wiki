@@ -4,6 +4,8 @@
 
 [References](https://github.com/rociorey/cci-2020/wiki/References)
 
+Glossary
+
 [Unit 1: Creative coding & Creative computing frameworks](https://github.com/rociorey/cci-2020/wiki/%5BUnit-1-%5D-Creative-Coding-&-Creative-Computing-Frameworks)
 
 [Unit 2: Introducing computational futures & Artificial intelligence](https://github.com/rociorey/cci-2020/wiki/%5BUnit-2%5D-Introducing-Computational-Futures-and-Artificial-Intelligence)
