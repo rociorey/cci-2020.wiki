@@ -55,6 +55,8 @@
 ## Design
 [Programming Design Systems](https://programmingdesignsystems.com/)
 
+[Converting colours website](https://convertingcolors.com/)
+
 ## General knowledge
 [Wait but Why website](https://waitbutwhy.com/)
 
