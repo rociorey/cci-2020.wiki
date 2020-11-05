@@ -1,3 +1,5 @@
 [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) - computer scientist who invented the compiler
 
-[Chris Milk](http://milk.co/installations.html): interactive designer (Indira referenced him in our first Arduino class)
+[Chris Milk](http://milk.co/installations.html)- interactive designer (Indira referenced him in our first Arduino class)
+
+[Bernie De Koven] (https://en.wikipedia.org/wiki/Bernie_De_Koven) - game designer 
