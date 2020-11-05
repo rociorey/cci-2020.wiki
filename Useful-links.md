@@ -9,9 +9,8 @@
 
 ## Creative Coding
 
-[Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and)
-
 [Awesome Creative Coding github wiki](https://github.com/terkelg/awesome-creative-coding)
+
 
 ## Javascript
 
@@ -44,6 +43,8 @@
 [The Coding Train ml5.js YT playlist](https://www.youtube.com/watch?v=jmznx0Q1fP0&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
 
 ## Physical Computing
+[Arduino simulator]([Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and)): useful if you don't have access to a physical Arduino
+
 [Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
 
 ## Well-being
