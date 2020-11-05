@@ -2,4 +2,4 @@
 
 [Chris Milk](http://milk.co/installations.html)- interactive designer (Indira referenced him in our first Arduino class)
 
-[Bernie De Koven] (https://en.wikipedia.org/wiki/Bernie_De_Koven) - game designer 
+[Bernie De Koven](https://en.wikipedia.org/wiki/Bernie_De_Koven) - game designer 
