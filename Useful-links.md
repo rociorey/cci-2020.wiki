@@ -67,3 +67,6 @@
 ## Maths
 [BetterExplained website](https://betterexplained.com/)
 
+## Portfolio 
+[Introbots project development](https://www.behance.net/gallery/69142363/Introbots): nice example of a way of explaining a physical computing project
+
