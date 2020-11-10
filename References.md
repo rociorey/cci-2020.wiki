@@ -6,4 +6,4 @@
 
 Books/Films...
 
-Quotes
+[Quotes](https://github.com/rociorey/cci-2020/wiki/Quotes)
