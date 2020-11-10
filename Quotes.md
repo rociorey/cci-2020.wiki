@@ -1,0 +1,1 @@
+**"Sit on the discomfort of not knowing what's going on"** - _Alice Stewart_ on the process of coding
