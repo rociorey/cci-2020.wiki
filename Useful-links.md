@@ -24,9 +24,12 @@
 
 [The Coding Train introduction to P5.js playlist](https://www.youtube.com/watch?v=HerCR8bw_GE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&ab_channel=TheCodingTrain&fbclid=IwAR0GR2z_mgVocSBETyC2m6qXgEmE_mcCFI3TEyDFg0pmGk2YMJn9smB71ns)
 
+## Node.js
+
 [P5.js 2020 Showcase](https://showcase.p5js.org/#/2020-All)
 
 [Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
+[Node Serial Port explanation](https://serialport.io/docs/guide-about)
 
 ## Computing History
 [Computing course YT playlist by Crush Course](https://www.youtube.com/watch?v=tpIctyqH29Q&list=PLH2l6uzC4UEW0s7-KewFLBC1D0l6XRfye)
