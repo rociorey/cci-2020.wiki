@@ -13,4 +13,10 @@
 
 [Solution for receding landscapes by Alex Goodall](https://editor.p5js.org/pecheinterdite/sketches/McTOecsOL)
 
+[Iteration + Interaction: Lines to the Cursor by Alex Goodall](https://editor.p5js.org/pecheinterdite/sketches/T1wJSejdw)
+
 [Staring art challenge by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/zMKBggBJX)
+
+[Recoding Schotter by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/nE4O5hTjZ1)
+
+
