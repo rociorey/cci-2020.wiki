@@ -1,1 +1,1 @@
-# Exercises/Sketches/Solutions from other students!
+# Exercises/Solutions/Explorations by students!
