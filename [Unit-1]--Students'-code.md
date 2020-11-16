@@ -1,5 +1,8 @@
 # Exercises/Solutions/Explorations by students!
 
+### 09.11.20 -
+[TV-like interactive sketch by Imogen Fox](https://editor.p5js.org/imogenloisfox/sketches/6B5hGdwEr)
+
 ### 10.11.20 -
 [Conditional testing - State machine 3 by Niall Ashley](https://editor.p5js.org/niallashley/sketches/OYbC17t6W)
 
