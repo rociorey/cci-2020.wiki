@@ -58,6 +58,8 @@
 ## Well-being
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
 
+['Meditation now' book](https://www.amazon.com/Meditation-Now-Beginners-Elizabeth-Reninger/dp/1623154979)
+
 ## Games
 [Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
 
