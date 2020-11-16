@@ -1,1 +1,2 @@
-# Exercises/solutions/explorations from unit 2 by students!
+# Exercises/Solutions/Explorations from Unit 2 by students!
+
