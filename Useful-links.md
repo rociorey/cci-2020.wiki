@@ -11,6 +11,8 @@
 
 [Awesome Creative Coding github wiki](https://github.com/terkelg/awesome-creative-coding)
 
+['Code as creative medium' book](https://mitpress.mit.edu/books/code-creative-medium)
+
 
 ## Javascript
 
