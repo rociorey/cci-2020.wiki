@@ -19,4 +19,6 @@
 
 [Recoding Schotter by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/nE4O5hTjZ1)
 
+[Iteration experiment by Imogen Fox](https://editor.p5js.org/imogenloisfox/sketches/KVIW1IFa5)
+
 
