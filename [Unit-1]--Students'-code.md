@@ -9,6 +9,8 @@
 ### 13.11.20 -
 [State machine IV by Abi Sansome](https://editor.p5js.org/Mnstrmkr/sketches/S--GiGr5w)
 
+[One-Person Pong by Linda Cebecauerova](https://editor.p5js.org/LindaCebe/sketches/FMoNFIfSm)
+
 ### 16.11.20 - 
 
 [Solution for receding landscapes by Alex Goodall](https://editor.p5js.org/pecheinterdite/sketches/McTOecsOL)
