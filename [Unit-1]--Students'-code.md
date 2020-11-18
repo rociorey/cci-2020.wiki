@@ -9,8 +9,6 @@
 ### 13.11.20 -
 [State machine IV by Abi Sansome](https://editor.p5js.org/Mnstrmkr/sketches/S--GiGr5w)
 
-[One-Person Pong by Linda Cebecauerova](https://editor.p5js.org/LindaCebe/sketches/FMoNFIfSm)
-
 ### 16.11.20 - 
 
 [Solution for receding landscapes by Alex Goodall](https://editor.p5js.org/pecheinterdite/sketches/McTOecsOL)
@@ -29,3 +27,5 @@
 [Terrain generation by Josef Murmann](https://editor.p5js.org/JosefMurmann/present/cWFuFnbU7)
 
 [Mini Calendar but for the whole year by Anna Ketre](https://editor.p5js.org/ketre/sketches/-1SMwXi91)
+
+[One-Person Pong by Linda Cebecauerova](https://editor.p5js.org/LindaCebe/sketches/FMoNFIfSm)
