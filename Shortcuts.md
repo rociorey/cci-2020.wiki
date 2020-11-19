@@ -3,7 +3,8 @@
 ### General
 
 [DIP-CC Slack Channel](https://app.slack.com/client/TL4AUF9UY/C016B11RSE7)
-[Book technicians ](https://outlook.office365.com/owa/calendar/CreativeComputingInstitute1@artslondon.onmicrosoft.com/bookings/)
+
+[Book technicians](https://outlook.office365.com/owa/calendar/CreativeComputingInstitute1@artslondon.onmicrosoft.com/bookings/)
 
 
 ### Unit 1 - Creative computing & Computing frameworks
