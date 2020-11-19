@@ -44,7 +44,7 @@
 
 [Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
 
-## Machine Learning
+## Machine Learning / Artificial Intelligence
 [Moral Machine website](https://www.moralmachine.net/) : platform questioning the moral of decisions taken by machines
 
 [Article about the problem of AI classifying images](https://www.excavating.ai/)
@@ -54,6 +54,8 @@
 [The Coding Train ml5.js YT playlist](https://www.youtube.com/watch?v=jmznx0Q1fP0&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
 
 [Tensor.flow article](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
+
+["The danger of Ai is weirder than you think" TED talk by Janelle Shane](https://www.ted.com/talks/janelle_shane_the_danger_of_ai_is_weirder_than_you_think)
 
 ## Physical Computing
 
