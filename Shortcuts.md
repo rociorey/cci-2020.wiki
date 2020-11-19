@@ -1,5 +1,10 @@
 ## Quick shortcuts 
 
+### General
+
+[DIP-CC Slack Channel](https://app.slack.com/client/TL4AUF9UY/C016B11RSE7)
+
+
 ### Unit 1 - Creative computing & Computing frameworks
 
 [Unit 1 Moodle Page](https://moodle.arts.ac.uk/course/view.php?id=48806)
