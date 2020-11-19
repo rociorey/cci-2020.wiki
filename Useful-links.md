@@ -1,6 +1,11 @@
 # Here we can gather useful links to resources!
 
+## CCI
+
+[Book technicians ](https://outlook.office365.com/owa/calendar/CreativeComputingInstitute1@artslondon.onmicrosoft.com/bookings/)
+
 ## Internet
+
 [How internet works YT video](https://www.youtube.com/watch?v=7_LPdttKXPc) : explains what a server, client etc is
 
 [What is a protocol YT video](https://www.youtube.com/watch?v=0U31-O4oEPc)
