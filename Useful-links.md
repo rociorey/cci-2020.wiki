@@ -59,6 +59,8 @@
 
 ["The danger of Ai is weirder than you think" TED talk by Janelle Shane](https://www.ted.com/talks/janelle_shane_the_danger_of_ai_is_weirder_than_you_think)
 
+["Is Videoconferencing With Smart Glasses Possible?' YT video](https://www.youtube.com/watch?v=atzPvW95ahQ&amp;fbclid=IwAR0lRqQrIX7YIovOxWic2vmkmwOntFlJDNuL1YrwpmBoxYSxK1j7hNISPfA&amp;ab_channel=TwoMinutePapers)
+
 ## Physical Computing
 
 [Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
