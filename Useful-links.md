@@ -93,3 +93,6 @@
 ## Portfolio 
 [Introbots project development](https://www.behance.net/gallery/69142363/Introbots): nice example of a way of explaining a physical computing project
 
+## Advice 
+[Ira Glass on storytelling](https://vimeo.com/24715531)
+
