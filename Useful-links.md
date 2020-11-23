@@ -35,7 +35,7 @@
 
 [P5.js 2020 Showcase](https://showcase.p5js.org/#/2020-All)
 
-[Object explanation](https://javascript.info/object) [AND](https://github.com/processing/p5.js/wiki/JavaScript-basics#basic-objects)
+[Object explanation](https://javascript.info/object) [Another explanation](https://github.com/processing/p5.js/wiki/JavaScript-basics#basic-objects)
 
 ## Node.js
 
