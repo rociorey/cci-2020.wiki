@@ -37,6 +37,9 @@
 
 [Object explanation](https://javascript.info/object) [Another explanation](https://github.com/processing/p5.js/wiki/JavaScript-basics#basic-objects)
 
+[What the heck is a callback](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced)
+
+
 ## Node.js
 
 [Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
