@@ -42,7 +42,11 @@
 ### 24.11.20 - 
 [Array - Living Line 1 by Madison Neate](https://editor.p5js.org/madisonneate/sketches/yArJQJgr5n)
 
+[Animated walk cycle by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/FtFdLv4Sb)
+
 ### 25.11.20 - 
 [Array - Living Line 1 messed up version by Rocio Rey](https://editor.p5js.org/rociorey/sketches/-PzAmzz6r)
+
+[Unpredictability - Coin Toss by Rocio Rey](https://editor.p5js.org/rociorey/sketches/unv3oenN7)
 
 
