@@ -39,4 +39,10 @@
 ### 23.11.20 - 
 [Unpredictability - Coin Toss by Alex](https://editor.p5js.org/pecheinterdite/sketches/ohpbRbj57)
 
+### 24.11.20 - 
+[Array - Living Line 1 by Madison Neate](https://editor.p5js.org/madisonneate/sketches/yArJQJgr5n)
+
+### 25.11.20 - 
+[Array - Living Line 1 messed up version by Rocio Rey](https://editor.p5js.org/rociorey/sketches/-PzAmzz6r)
+
 
