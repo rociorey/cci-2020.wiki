@@ -66,6 +66,8 @@
 
 ["Is Videoconferencing With Smart Glasses Possible?' YT video](https://www.youtube.com/watch?v=atzPvW95ahQ&amp;fbclid=IwAR0lRqQrIX7YIovOxWic2vmkmwOntFlJDNuL1YrwpmBoxYSxK1j7hNISPfA&amp;ab_channel=TwoMinutePapers)
 
+[Recognizing the bias of AI](https://internethealthreport.org/2019/recognizing-the-bias-of-artificial-intelligence/)
+
 ## Physical Computing
 
 [Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
@@ -100,4 +102,3 @@
 
 ## Advice 
 [Ira Glass on storytelling](https://vimeo.com/24715531)
-
