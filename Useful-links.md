@@ -39,6 +39,8 @@
 
 [What the heck is a callback](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced)
 
+[P5 Perlin noise explanation by Gene Kogan](https://genekogan.com/code/p5js-perlin-noise/)
+
 
 ## Node.js
 
