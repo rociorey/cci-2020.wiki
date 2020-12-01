@@ -54,3 +54,7 @@
 
 [Line interaction by Sophie Nadel](https://editor.p5js.org/snadel98/sketches/7rl8MTZY-)
 
+### 01.12.20 -
+[Time & intersection - Audio sensitive animation by Joseff Murmann](https://editor.p5js.org/JosefMurmann/sketches/lPVmDlE8W)
+
+[Time & intersection - Eyes following cursor by Joseff Murmann](https://editor.p5js.org/JosefMurmann/sketches/Kvqt2fR12)
