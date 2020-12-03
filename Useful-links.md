@@ -48,6 +48,9 @@
 
 [Node Serial Port explanation](https://serialport.io/docs/guide-about)
 
+## GitHub
+[How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
+
 ## Computing History
 [Computing course YT playlist by Crush Course](https://www.youtube.com/watch?v=tpIctyqH29Q&list=PLH2l6uzC4UEW0s7-KewFLBC1D0l6XRfye)
 
