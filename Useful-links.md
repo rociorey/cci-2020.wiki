@@ -21,6 +21,8 @@
 ## Web
 [Beginner Web Design using HTML5, CSS3 & Visual Studio Code](https://www.youtube.com/watch?v=C5QFHp1oAws&fbclid=IwAR0hVWm1sHzlImtrFnXs1hF9j8XyaIhY1juEnvmHG0InYJ1aloMS5aStnGw)
 
+[SuperHi Course to create your first website](https://www.superhi.com/courses/plan-design-and-code-your-first-website)
+
 ## Javascript
 
 [JavaScript basic syntax](https://github.com/processing/p5.js/wiki/JavaScript-basics#variables)
