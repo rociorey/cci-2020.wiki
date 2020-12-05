@@ -23,6 +23,10 @@
 
 [SuperHi Course to create your first website](https://www.superhi.com/courses/plan-design-and-code-your-first-website)
 
+## CSS
+
+[A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 ## Javascript
 
 [JavaScript basic syntax](https://github.com/processing/p5.js/wiki/JavaScript-basics#variables)
