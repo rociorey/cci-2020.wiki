@@ -60,3 +60,6 @@
 [Time & interaction - Eyes following cursor by Joseff Murmann](https://editor.p5js.org/JosefMurmann/sketches/Kvqt2fR12)
 
 [Time & interaction - Raindrops by Joseff Murmann](https://editor.p5js.org/JosefMurmann/sketches/NnHmydl11)
+
+### 06.12.20 -
+[Time & Interaction - Easing by Rocio Rey](https://editor.p5js.org/rociorey/sketches/C97cmGm-t)
