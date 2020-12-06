@@ -47,6 +47,8 @@
 
 [P5 Perlin noise explanation by Gene Kogan](https://genekogan.com/code/p5js-perlin-noise/)
 
+[Easing and tweening explanation YT video](https://www.youtube.com/watch?v=zLh0K1PdUbc)
+
 
 ## Node.js
 
