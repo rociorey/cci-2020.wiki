@@ -49,7 +49,9 @@
 
 [Unpredictability - Coin Toss by Rocio Rey](https://editor.p5js.org/rociorey/sketches/unv3oenN7)
 
-[Living line by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/MYRfof0Co)
+[Array - Living line I by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/MYRfof0Co)
+
+[Array - Living Line II by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/Hxgy4kXky)
 
 ### 30.11.20 - 
 [Landscapes by Grace Anderson](https://editor.p5js.org/GraceAnderson/full/YoZDRdCKR)
