@@ -40,23 +40,23 @@
 [Unpredictability - Coin Toss by Alex](https://editor.p5js.org/pecheinterdite/sketches/ohpbRbj57)
 
 ### 24.11.20 - 
-[Array - Living Line 1 by Madison Neate](https://editor.p5js.org/madisonneate/sketches/yArJQJgr5n)
+[Arrays - Living Line 1 by Madison Neate](https://editor.p5js.org/madisonneate/sketches/yArJQJgr5n)
 
-[Animated walk cycle by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/FtFdLv4Sb)
+[Unpredictability - Animated walk cycle by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/FtFdLv4Sb)
 
 ### 25.11.20 - 
-[Array - Living Line 1 messed up version by Rocio Rey](https://editor.p5js.org/rociorey/sketches/-PzAmzz6r)
+[Arrays - Living Line 1 messed up version by Rocio Rey](https://editor.p5js.org/rociorey/sketches/-PzAmzz6r)
 
 [Unpredictability - Coin Toss by Rocio Rey](https://editor.p5js.org/rociorey/sketches/unv3oenN7)
 
-[Array - Living line I by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/MYRfof0Co)
+[Arrays - Living line I by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/MYRfof0Co)
 
-[Array - Living Line II by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/Hxgy4kXky)
+[Arrays - Living Line II by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/Hxgy4kXky)
 
 ### 30.11.20 - 
-[Landscapes by Grace Anderson](https://editor.p5js.org/GraceAnderson/full/YoZDRdCKR)
+[Unpredictability - Landscapes by Grace Anderson](https://editor.p5js.org/GraceAnderson/full/YoZDRdCKR)
 
-[Line interaction by Sophie Nadel](https://editor.p5js.org/snadel98/sketches/7rl8MTZY-)
+[Arrays - Line interaction by Sophie Nadel](https://editor.p5js.org/snadel98/sketches/7rl8MTZY-)
 
 ### 01.12.20 -
 [Time & interaction - Audio sensitive animation by Joseff Murmann](https://editor.p5js.org/JosefMurmann/sketches/lPVmDlE8W)
