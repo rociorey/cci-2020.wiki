@@ -49,6 +49,8 @@
 
 [Easing and tweening explanation YT video](https://www.youtube.com/watch?v=zLh0K1PdUbc)
 
+[P5 Global and instance mode](https://github.com/processing/p5.js/wiki/Global-and-instance-mode)
+
 
 ## Node.js
 
