@@ -63,3 +63,5 @@
 
 ### 06.12.20 -
 [Time & Interaction - Easing by Rocio Rey](https://editor.p5js.org/rociorey/sketches/C97cmGm-t)
+
+[Time & Interaction - Ripples in a pond by Mara Cosleacara](https://editor.p5js.org/maracosleacara/sketches/QacBnT9NQ)
