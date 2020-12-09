@@ -83,6 +83,8 @@
 
 [Recognizing the bias of AI](https://internethealthreport.org/2019/recognizing-the-bias-of-artificial-intelligence/)
 
+[Ai Artists website](https://aiartists.org/)
+
 ## Physical Computing
 
 [Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
