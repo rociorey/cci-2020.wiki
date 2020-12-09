@@ -1,3 +1,5 @@
+[Ai Artists reference website](https://aiartists.org/)
+
 [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) - computer scientist who invented the compiler
 
 [Chris Milk](http://milk.co/installations.html)- interactive designer (Indira referenced him in our first Arduino class)
