@@ -72,3 +72,8 @@
 
 ### 07.12.20 -
 [Text & Language - Nonesense words by Mara Cosleacara](https://editor.p5js.org/maracosleacara/sketches/2VSvz9Q_U)
+
+### 08.12.20 -
+[Text & Language - Letter Frequency by Niall Ashley](https://editor.p5js.org/niallashley/sketches/RAS3c7HRV)
+
+[Text & Language - Letter Frequency by Mara Cosleacara](https://editor.p5js.org/maracosleacara/sketches/Zm8dRaFXI)
