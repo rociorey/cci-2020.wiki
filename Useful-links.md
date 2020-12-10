@@ -93,6 +93,8 @@
 
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
+[Adafruit Learning guides](https://learn.adafruit.com/guides/beginner)
+
 ## Well-being
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
 
