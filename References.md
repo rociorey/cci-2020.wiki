@@ -10,6 +10,6 @@
 
 [Exhibitions](https://github.com/rociorey/cci-2020/wiki/Exhibitions)
 
-Books/Films...
+[Books](https://github.com/rociorey/cci-2020/wiki/Books)
 
 [Quotes](https://github.com/rociorey/cci-2020/wiki/Quotes)
