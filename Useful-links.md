@@ -95,6 +95,8 @@
 
 [Adafruit Learning guides](https://learn.adafruit.com/guides/beginner)
 
+[Resistor Calculator](http://resistor.cherryjourney.pt/)
+
 ## Well-being
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
 
