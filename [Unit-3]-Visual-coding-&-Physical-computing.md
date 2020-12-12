@@ -1,6 +1,7 @@
 # Notes + clarifications of Unit 3 lectures
 
 [[Unit 3] Student's code](https://github.com/rociorey/cci-2020/wiki/%5BUnit-3%5D--Students'-code)
+
 [[Unit 3] Useful links](https://github.com/rociorey/cci-2020/wiki/%5BUnit-3%5D-Useful-links)
 
 ### Lectures
