@@ -99,6 +99,8 @@
 
 [LCD Custom Character Generator](https://maxpromer.github.io/LCD-Character-Creator/)
 
+[LCD Display guide](https://www.makerguides.com/character-lcd-arduino-tutorial/)
+
 ## Well-being
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
 
