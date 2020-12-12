@@ -86,16 +86,18 @@
 [Ai Artists website](https://aiartists.org/)
 
 ## Physical Computing
-
-[Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
-
-[Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
-
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
 [Adafruit Learning guides](https://learn.adafruit.com/guides/beginner)
 
 [Resistor Calculator](http://resistor.cherryjourney.pt/)
+
+### Arduino
+[Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
+
+[Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
+
+[LCD Custom Character Generator](https://maxpromer.github.io/LCD-Character-Creator/)
 
 ## Well-being
 [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
