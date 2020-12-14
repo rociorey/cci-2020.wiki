@@ -80,3 +80,7 @@
 
 ### 14.12.20 -
 [Text & Language - Nonesense words by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/iu0jtRq_T)
+
+[Simulation - Circle Packing by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/JQYSJH57q)
+
+[Simulation - Fractal Tree by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/ozyPawIdV)
