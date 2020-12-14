@@ -77,3 +77,6 @@
 [Text & Language - Letter Frequency by Niall Ashley](https://editor.p5js.org/niallashley/sketches/RAS3c7HRV)
 
 [Text & Language - Letter Frequency by Mara Cosleacara](https://editor.p5js.org/maracosleacara/sketches/Zm8dRaFXI)
+
+### 14.12.20 -
+[Text & Language - Nonesense words by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/iu0jtRq_T)
