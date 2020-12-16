@@ -23,3 +23,9 @@
 [Rocio Rey](https://rociorey.github.io/cci_experiements/)
 
 [Sophie Nadel](https://tomhodson.github.io/PoemProject/sandpile_poem/)
+
+
+### 16.12.20 - Remixing Arduino book projects
+[Group 1 - Angelika Vladimirova, Guy Ronen, Madison Neate, Mara Anisia Cosleacara, Ben Jones, Sophie Nadel](https://artslondon-my.sharepoint.com/:p:/g/personal/b_jones0720181_arts_ac_uk/EVsy8VhA89VFr7VYHoNVJl0BfQCo0H3-SPbN5W43kjsHvg?e=unvAER)
+
+[Group 11 - Zhou Fand & Rocio Rey](https://docs.google.com/document/d/19z2b2gtwIwasMjluG7nPKnhMd8umDnVmlft0pzwWcqk/edit)
