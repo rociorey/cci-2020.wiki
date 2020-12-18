@@ -85,6 +85,8 @@
 
 [Ai Artists website](https://aiartists.org/)
 
+[Chart of Neural Networks](https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464)
+
 ## Physical Computing
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
