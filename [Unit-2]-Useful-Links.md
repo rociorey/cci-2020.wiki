@@ -23,3 +23,5 @@
 
 [MIT Technology Review article on Google firing Timnit Gebru](https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/)
 
+[Huggingface models](https://huggingface.co/models)
+
