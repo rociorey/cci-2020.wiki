@@ -87,6 +87,8 @@
 
 [Chart of Neural Networks](https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464)
 
+[Machine Learning for creativity and design](https://neurips2020creativity.github.io/): NeurIPS is the main international ML conference
+
 ## Physical Computing
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
