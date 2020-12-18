@@ -229,3 +229,55 @@ I should tell the rest of the class about this site when we're all back for disc
 
 15:16
 For instance, you may already be using a neural net that fine-tunes itself to you if you're using face recognition in your phone (or your photo album), voice recognition (e.g. for google or alexa or siri), predictive text for SMS, etc.
+
+
+Rocio Belen Rey Aloe
+Rocio Belen Rey Aloe
+15:22
+
+That's true, I guess it's already been personalised in a sense, although the everyday person might not be aware of exactly what's happening (I guess that's why documentaries like The social dilemma are appearing). I totally see the benefits for groups of people to learn how to manage these technologies themselves! Although I always wonder how we can make these new technologies reach more of the general public that's usually left behind 
+
+Rebecca Fiebrink
+Rebecca Fiebrink
+15:24
+
+Yeah I think that's a key question! And there's room for lots of further work to explore other ways that individuals might benefit from ML systems that they train/configure themselves (or for each other, or otherwise outside the remit of large corporations), as well as lots of room to explore new ways of engaging the general public in understanding these technologies and contributing to debates & decision-making about their ethical use
+
+Dan Woodcock
+Dan Woodcock
+15:29
+
+@Rocio Belen Rey Aloe  I wonder if there is a good NN subreddit..
+
+Karl
+Karl
+15:30
+
+In relation to ethical concerns - It feels like a double edged sword in some ways. It seems like the solution to concerns of representation is gathering mountains of data so that these models can understand difference and don’t become ablest, racist, sexist by omission however all of this data being in the hands of private capitalist companies feels worrying. 
+
+Rebecca Fiebrink
+Rebecca Fiebrink
+15:31
+
+Great point, Karl!
+
+Guy Ronen
+Guy Ronen
+15:32
+
+Yeah I agree @karl, Ramon Amaro has a really interesting take on it - e-flux.com/architecture/becoming-digital/248073/as-if
+
+Rebecca Fiebrink
+Rebecca Fiebrink
+15:32
+
+Ah I love Ramon's work!
+
+15:33
+We should try to get him to give a guest talk at CCI...
+
+Guy Ronen
+Guy Ronen
+15:33
+
+Oh yes that would be great!!
