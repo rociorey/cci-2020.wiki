@@ -19,3 +19,5 @@
 
 [Chart of Neural Networks](https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464)
 
+[Ramon Amaro's 'As if'](https://www.e-flux.com/architecture/becoming-digital/248073/as-if/)
+
