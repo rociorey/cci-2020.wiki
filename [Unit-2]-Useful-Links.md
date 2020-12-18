@@ -21,3 +21,5 @@
 
 [Ramon Amaro's 'As if'](https://www.e-flux.com/architecture/becoming-digital/248073/as-if/)
 
+[MIT Technology Review article on Google firing Timnit Gebru](https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/)
+
