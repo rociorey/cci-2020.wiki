@@ -4,4 +4,6 @@
 
 [[Unit 1] Useful links](https://github.com/rociorey/cci-2020/wiki/%5BUnit-1%5D-Useful-links)
 
+### Lectures
+
 [Lesson One: Counting and Remembering Notes](https://github.com/rociorey/cci-2020/wiki/Lesson-One:-Counting-and-Remembering-Notes)
