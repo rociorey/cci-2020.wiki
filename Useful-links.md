@@ -60,6 +60,8 @@
 
 [Node Serial Port explanation](https://serialport.io/docs/guide-about)
 
+[Serial to browser using Node.js](http://www.tigoe.com/pcomp/code/arduinowiring/1096/)
+
 ## GitHub
 [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
 
