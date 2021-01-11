@@ -133,7 +133,9 @@
 
 [Modulo explanation by Golan Levis](https://www.youtube.com/watch?v=r5Iy3v1co0A)
 
-[Ho volume changes when changing dimensions](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/cc-6th-volume-with-fractions/v/how-volume-changes-from-changing-dimensions)
+[How volume changes when changing dimensions](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/cc-6th-volume-with-fractions/v/how-volume-changes-from-changing-dimensions)
+
+[Logical statements](https://instrumentationtools.com/wp-content/uploads/2017/07/instrumentationtools.com_digital-logic-gates-truthtables.png)
 
 ## Portfolio 
 [Introbots project development](https://www.behance.net/gallery/69142363/Introbots): nice example of a way of explaining a physical computing project
