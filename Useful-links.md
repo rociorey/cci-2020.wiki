@@ -112,6 +112,8 @@
 
 ['Meditation now' book](https://www.amazon.com/Meditation-Now-Beginners-Elizabeth-Reninger/dp/1623154979)
 
+['Headspace' on Netflix](headspace.com/netflix)
+
 ## Games
 [Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
 [Miegakure" a 4D game](https://www.youtube.com/watch?v=0t4aKJuKP0Q)
