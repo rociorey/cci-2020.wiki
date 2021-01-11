@@ -19,3 +19,5 @@
 [Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
 
 [Node Serial Port explanation](https://serialport.io/docs/guide-about)
+
+[Serial to browser using Node.js](http://www.tigoe.com/pcomp/code/arduinowiring/1096/)
