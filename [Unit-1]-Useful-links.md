@@ -23,3 +23,6 @@
 [P5 Global and instance mode](https://github.com/processing/p5.js/wiki/Global-and-instance-mode)
 
 [P5 transformations explanation](https://genekogan.com/code/p5js-transformations/)
+
+## C++
+[C++ Language Basics by Jetty Nimoy](https://github.com/openframeworks/ofBook/blob/master/chapters/cplusplus_basics/unabridged.md)
