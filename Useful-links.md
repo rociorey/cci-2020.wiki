@@ -62,6 +62,9 @@
 
 [Serial to browser using Node.js](http://www.tigoe.com/pcomp/code/arduinowiring/1096/)
 
+## C++
+[C++ Language Basics by Jetty Nimoy](https://github.com/openframeworks/ofBook/blob/master/chapters/cplusplus_basics/unabridged.md)
+
 ## GitHub
 [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
 
