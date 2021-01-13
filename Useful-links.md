@@ -96,6 +96,8 @@
 
 [Machine Learning for creativity and design](https://neurips2020creativity.github.io/): NeurIPS is the main international ML conference
 
+['Augmenting Human Intellect' book by Douglas Engelbart](https://www.dougengelbart.org/content/view/138/#6)
+
 ## Physical Computing
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
