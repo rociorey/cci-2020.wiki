@@ -25,3 +25,4 @@
 
 [Huggingface models](https://huggingface.co/models)
 
+['Augmenting Human Intellect' book by Douglas Engelbart](https://www.dougengelbart.org/content/view/138/#6)
