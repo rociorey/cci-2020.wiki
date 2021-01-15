@@ -70,3 +70,20 @@ Would it be realistic us as students to create our own models like this? Yet to 
 
 **Alexander Fefegha-Etta:**
 I think it depends on your competency with code right and how well you get yourself immersed with it. I even think about why would you use GANs to make a 3d model, is it to create a new shape that you can't even think of
+
+**Student:**
+Just to speed up process of having to manually model a figure from a painting, which would usually be abstract and not follow exact anatomy (usually seen in photography)
+
+**Alexander Fefegha-Etta:**
+would the generated image take the form of 2d or 3d?
+
+**Student:**
+Plus a lot of art is moving to crypto world at the moment, I think traditional artists are sort of left out mix as their work adds nothing new in digital space 
+Ohh 3d
+
+**Alexander Fefegha-Etta:**
+I guess holoGAN could attempt that
+crypto art is an area I been following atm
+loopifyyy.medium.com/the-proof-of-nfts-3-5m-beeple-drop-37955867d789
+this is a good good guide - justincone.com/posts/nft-skeptics-guide/?utm_campaign=10%20Things%2020210108&utm_medium=email&utm_source=Revue%20newsletter
+I guess the uptake of crypto art is due to the pandemic and the hype that is associated with bitcoin atm 
