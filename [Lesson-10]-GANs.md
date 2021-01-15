@@ -128,3 +128,6 @@ any more resources on the ethical side?
 
 **Alexander Fefegha-Etta:**
 arxiv.org/pdf/2001.09528.pdf
+
+**Rebecca Fiebrink:**
+Biggest venues for AI/ML + ethics papers: dl.acm.org/conference/fat and facctconference.org (both will be accessible if you log in with UAL credentials). These aren't GAN-specific but will have a lot of relevant stuff
