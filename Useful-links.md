@@ -98,6 +98,8 @@
 
 ['Augmenting Human Intellect' book by Douglas Engelbart](https://www.dougengelbart.org/content/view/138/#6)
 
+[The verge article on the Portrait of Edmond Belamy](https://www.theverge.com/2018/10/23/18013190/ai-art-portrait-auction-christies-belamy-obvious-robbie-barrat-gans)
+
 ## Physical Computing
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
