@@ -116,12 +116,20 @@ I guess the uptake of crypto art is due to the pandemic and the hype that is ass
 Digital Artist Beeple Sells $582,000 of Crypto Art in 5 Minutes
 decrypt.co/51270/beeple-nft-sale (for those who are not familiar)
 
+***
+
+### GANs creating sound and text
+
 **Student:**
 Is there any references for GANs/NN creating sound with text?
 
 **Alexander Fefegha-Etta:**
 medium.com/syncedreview/deepmind-uses-gans-to-convert-text-to-speech-ec30500b72a3
 magenta.tensorflow.org/gansynth
+
+***
+
+### Resources
 
 **Student:**
 any more resources on the ethical side?
