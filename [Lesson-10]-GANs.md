@@ -1,5 +1,17 @@
+## Extracts from lesson 10 chat:
+***
+
+### Geomancer by Lawrence Lek
+
 **Student:**
 I remember this movie i saw,i think it would be interesting to watch if u didnt yet its about AI who wants to become an artist 😃 Called geomancer by lawrence lek
+
+**Alexander Fefegha-Etta:**
+vimeo.com/210494259 geomancer trailer
+
+***
+
+### GANs discriminator
 
 **Student:**
 quick question, in GANs only the discriminator has access to the data? like was the generator previously trained or it just does random stuff and it learns from the discriminator how to make what it is supposed to
@@ -20,12 +32,16 @@ The portion of the GAN that trains the generator includes:
 - discriminator output
 - generator loss, which penalizes the generator for failing to fool the discriminator
 
+***
+
+### Backpropagation
 
 **Alexander Fefegha-Etta:**
 if anyone who want to understand backpropagation, this is a good video - youtube.com/watch?v=Ilg3gGewQ5U 
 
-**Alexander Fefegha-Etta:**
-vimeo.com/210494259 geomancer trailer
+***
+
+### GANs generator
 
 **Student:**
 can i just check i've understood this correctly: a generator is successful when the discriminator is running at 50% accuracy, but this 50% accuracy will feed junk feedback back to the generator which will in turn start to make it less successful?
@@ -38,8 +54,12 @@ if the GAN trains past the point when the discriminator is giving completely ran
 good feedback from the discriminator is key to good performance from the generator
 as I quote @Rebecca Fiebrink "It's not like it's just getting a "real" or "fake" label from the discriminator and trying to randomly change its behaviour to get a better result-- the information it gets from the discriminator is more informative then that with regards to *how* it should change its behaviour"
 
+***
+
+### Runway
+
 **Student:**
-Wwondering why runway ml costs?
+Wondering why runway ml costs?
 
 **Rebecca Fiebrink:**
 It's because you're using GPUs on a cloud machine
@@ -53,6 +73,10 @@ Is the models on there open source or all locked to runway ml
 Plus to buy the hardware to do this reasonably can cost many thousands of pounds. Most ML researchers (and even creative folks using ML) outside of very large companies like Google use cloud computing for this, on platforms like Amazon AWS or paperspace etc., rather than pay a huge hardware cost up front. These platforms allow you to pay only for the compute time that you use, and to have access to more whenever you need it.
 BigGAN is available outside of Runway but I don't know of any platform that allows you to interact with it without writing code or running on a coding platform like Colab
 Most of the basic model types on Runway exist outside the Runway ecosystem, though there are a growing number (e.g., GANs trained on specific datasets like the Santa dataset) that are just within Runway.
+
+***
+
+### Train a model to generate 3D form paintings
 
 **Student:**
 Do you think it's possible to train a model which generates a 3D model from a painting? I found this tool called PiFuHD which creates a 3D model from a photo of a standing human so wondering if its possible with other images
