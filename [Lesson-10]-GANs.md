@@ -87,3 +87,30 @@ if the GAN trains past the point when the discriminator is giving completely ran
 good feedback from the discriminator is key to good performance from the generator
 14:53
 as I quote @Rebecca Fiebrink "It's not like it's just getting a "real" or "fake" label from the discriminator and trying to randomly change its behaviour to get a better result-- the information it gets from the discriminator is more informative then that with regards to *how* it should change its behaviour"
+
+Niall Ashley
+15:57
+I'm bit late but wondering why runway ml costs?
+Rebecca Fiebrink
+
+Rebecca Fiebrink
+15:58
+It's because you're using GPUs on a cloud machine
+15:58
+which can take a fair amount of electricity to run
+Niall Ashley
+
+Niall Ashley
+15:59
+Ahh is there any way to access for example bigGAN without using runway ml website?
+15:59
+Is the models on there open source or all locked to runway ml
+Rebecca Fiebrink
+
+Rebecca Fiebrink
+16:00
+Plus to buy the hardware to do this reasonably can cost many thousands of pounds. Most ML researchers (and even creative folks using ML) outside of very large companies like Google use cloud computing for this, on platforms like Amazon AWS or paperspace etc., rather than pay a huge hardware cost up front. These platforms allow you to pay only for the compute time that you use, and to have access to more whenever you need it.
+16:01
+BigGAN is available outside of Runway but I don't know of any platform that allows you to interact with it without writing code or running on a coding platform like Colab
+16:01
+Most of the basic model types on Runway exist outside the Runway ecosystem, though there are a growing number (e.g., GANs trained on specific datasets like the Santa dataset) that are just within Runway.
