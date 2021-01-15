@@ -111,3 +111,20 @@ crypto art is an area I been following atm
 loopifyyy.medium.com/the-proof-of-nfts-3-5m-beeple-drop-37955867d789
 this is a good good guide - justincone.com/posts/nft-skeptics-guide/?utm_campaign=10%20Things%2020210108&utm_medium=email&utm_source=Revue%20newsletter
 I guess the uptake of crypto art is due to the pandemic and the hype that is associated with bitcoin atm 
+
+**Alexander Fefegha-Etta:**
+Digital Artist Beeple Sells $582,000 of Crypto Art in 5 Minutes
+decrypt.co/51270/beeple-nft-sale (for those who are not familiar)
+
+**Student:**
+Is there any references for GANs/NN creating sound with text?
+
+**Alexander Fefegha-Etta:**
+medium.com/syncedreview/deepmind-uses-gans-to-convert-text-to-speech-ec30500b72a3
+magenta.tensorflow.org/gansynth
+
+**Student:**
+any more resources on the ethical side?
+
+**Alexander Fefegha-Etta:**
+arxiv.org/pdf/2001.09528.pdf
