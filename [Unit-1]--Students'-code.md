@@ -87,4 +87,4 @@
 
 ### Mock -
 
-[Mock Exam - Bee Reactor by Karoline Winzer] (https://editor.p5js.org/KaroElisa/sketches/Q21mrG2pJ)
+[Mock Exam - Bee Reactor by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/Q21mrG2pJ)
