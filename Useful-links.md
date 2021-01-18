@@ -65,6 +65,9 @@
 ## C++
 [C++ Language Basics by Jetty Nimoy](https://github.com/openframeworks/ofBook/blob/master/chapters/cplusplus_basics/unabridged.md)
 
+## openFrameworks
+[Learning page](https://openframeworks.cc/learning/)
+
 ## GitHub
 [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
 
