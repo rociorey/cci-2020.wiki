@@ -29,3 +29,5 @@
 
 ## openFrameworks
 [Learning page](https://openframeworks.cc/learning/)
+
+[Learning resources list](https://github.com/openframeworks/openFrameworks/wiki/Resources-for-Learning)
