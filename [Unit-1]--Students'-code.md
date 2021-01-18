@@ -89,4 +89,4 @@
 
 [Mock Exam - Bee Reactor by Karoline Winzer](https://editor.p5js.org/KaroElisa/sketches/Q21mrG2pJ)
 
-[Misha Notley - Each run of this sketch displays a different mask design for each CCTV camera that is currently live and recording within the Southwark borough (I was provided this 2021 dataset by Southwark Council CCTV department). Open the console, see which CCTV camera you've been given and become a faceless animated character. Conceal yourself from mass biometric data gathering administered by the UK Government. The ubioqiuty of facial recognition now spans all corners of London, with racial bias at its core. (the use of biased ML algorithms). (https://www.newscientist.com/article/2166207-discriminating-algorithms-5-times-ai-showed-prejudice/) This leads to unjust arrests and charges especially against the BAME community](https://editor.p5js.org/mishanotley/sketches/hF7qKs9lN)
+[Misha Notley - Each run of this sketch displays a different mask design for each CCTV camera that is currently live and recording within the Southwark borough](https://editor.p5js.org/mishanotley/sketches/hF7qKs9lN)
