@@ -68,6 +68,8 @@
 ## openFrameworks
 [Learning page](https://openframeworks.cc/learning/)
 
+[Learning resources list](https://github.com/openframeworks/openFrameworks/wiki/Resources-for-Learning)
+
 ## GitHub
 [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
 
