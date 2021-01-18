@@ -26,3 +26,6 @@
 
 ## C++
 [C++ Language Basics by Jetty Nimoy](https://github.com/openframeworks/ofBook/blob/master/chapters/cplusplus_basics/unabridged.md)
+
+## openFrameworks
+[Learning page](https://openframeworks.cc/learning/)
