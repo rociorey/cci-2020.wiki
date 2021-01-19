@@ -18,3 +18,7 @@
 
 [Unit 3: Visual coding & Physical computing](https://github.com/rociorey/cci-2020/wiki/%5BUnit-3%5D-Visual-coding-&-Physical-computing)
 
+## Socials
+[Skillshare document](https://docs.google.com/document/d/18lyxo4bgod8xEMeItVeAY_P_2KR74LAvCqsJKGN5en8/edit)
+
+[Session recordings - Coming soon]
