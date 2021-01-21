@@ -8,8 +8,8 @@
 
 [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) - artist
 
-[Daphne Oram - electronic music pioneer](https://en.wikipedia.org/wiki/Daphne_Oram)
+[Daphne Oram](https://en.wikipedia.org/wiki/Daphne_Oram) - electronic music pioneer
 
-[Gladys West - mathematician](https://en.wikipedia.org/wiki/Gladys_West)
+[Gladys West](https://en.wikipedia.org/wiki/Gladys_West) - mathematician
 
-[John Thompson - inventor of Lingo](https://en.wikipedia.org/wiki/John_Thompson_(inventor))
+[John Thompson](https://en.wikipedia.org/wiki/John_Thompson_(inventor)) - inventor of Lingo
