@@ -120,6 +120,8 @@
 
 [Resistor Calculator](http://resistor.cherryjourney.pt/)
 
+[Make: magazine projects hub](https://makeprojects.com/home?utm_source=makezine_nav)
+
 ### Arduino
 [Massimo Banzi](https://massimobanzi.com/about/) - cofounder of Arduino
 
