@@ -7,3 +7,5 @@
 [Bernie De Koven](https://en.wikipedia.org/wiki/Bernie_De_Koven) - game designer 
 
 [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) - artist
+
+[Daphne Oram - electronic music pioneer](https://en.wikipedia.org/wiki/Daphne_Oram)
