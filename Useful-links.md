@@ -128,6 +128,11 @@
 
 ['Headspace' on Netflix](headspace.com/netflix)
 
+## Advice 
+[Ira Glass on storytelling](https://vimeo.com/24715531)
+
+[Milton Glaser on 10 things he's learnt](https://www.miltonglaser.com/files/Essays-10things-8400.pdf)
+
 ## Games
 [Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
 [Miegakure" a 4D game](https://www.youtube.com/watch?v=0t4aKJuKP0Q)
@@ -154,8 +159,3 @@
 
 ## Licences
 [Beloved Community Licence](https://douglass.io/the-bcl)
-
-## Advice 
-[Ira Glass on storytelling](https://vimeo.com/24715531)
-
-[Milton Glaser on 10 things he's learnt](https://www.miltonglaser.com/files/Essays-10things-8400.pdf)
