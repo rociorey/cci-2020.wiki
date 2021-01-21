@@ -9,3 +9,5 @@
 [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) - artist
 
 [Daphne Oram - electronic music pioneer](https://en.wikipedia.org/wiki/Daphne_Oram)
+
+[Gladys West - mathematician](https://en.wikipedia.org/wiki/Gladys_West)
