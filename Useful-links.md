@@ -117,6 +117,10 @@
 [Resistor Calculator](http://resistor.cherryjourney.pt/)
 
 ### Arduino
+[Massimo Banzi](https://massimobanzi.com/about/) - cofounder of Arduino
+
+[David Cuartielles](https://www.linkedin.com/in/david-cuartielles-23bab14/?originalSubdomain=se) - cofounder of Arduino
+
 [Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
 
 [Jeremy Blum YT channel](https://www.youtube.com/sciguy14/videos): Arduino projects, tutorials...
