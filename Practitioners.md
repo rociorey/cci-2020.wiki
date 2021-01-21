@@ -17,3 +17,5 @@
 [John Thompson](https://en.wikipedia.org/wiki/John_Thompson_(inventor)) - inventor of Lingo
 
 [Lee 'Scratch' Perry](https://en.wikipedia.org/wiki/Lee_%22Scratch%22_Perry) - Jamaican record producer
+
+[Lawrence Lek](https://lawrencelek.com/info) - artist, filmmaker, and musician working in the fields of VR and simulation
