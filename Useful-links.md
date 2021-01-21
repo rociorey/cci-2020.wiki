@@ -82,6 +82,8 @@
 
 [Jantar Mantar](https://en.wikipedia.org/wiki/Jantar_Mantar)
 
+[Creative economy system](https://en.wikipedia.org/wiki/Creative_economy_(economic_system))
+
 ## Machine Learning / Artificial Intelligence
 [Moral Machine website](https://www.moralmachine.net/) : platform questioning the moral of decisions taken by machines
 
