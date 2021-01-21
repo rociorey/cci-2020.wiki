@@ -11,3 +11,5 @@
 [Daphne Oram - electronic music pioneer](https://en.wikipedia.org/wiki/Daphne_Oram)
 
 [Gladys West - mathematician](https://en.wikipedia.org/wiki/Gladys_West)
+
+[John Thompson - inventor of Lingo](https://en.wikipedia.org/wiki/John_Thompson_(inventor))
