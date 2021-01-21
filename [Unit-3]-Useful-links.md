@@ -10,6 +10,8 @@
 
 [Resistor Calculator](http://resistor.cherryjourney.pt/)
 
+[Make: magazine projects hub](https://makeprojects.com/home?utm_source=makezine_nav)
+
 ### Arduino
 [Tinkercad Arduino simulator](https://www.tinkercad.com/things/flHpOFbJ1CN-arduino-simulator-and): useful if you don't have access to a physical Arduino
 
