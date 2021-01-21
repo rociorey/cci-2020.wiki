@@ -181,3 +181,5 @@
 [Books](https://github.com/rociorey/cci-2020/wiki/Books)
 
 [Quotes](https://github.com/rociorey/cci-2020/wiki/Quotes)
+
+[Glossary](https://github.com/rociorey/cci-2020/wiki/Glossary)
