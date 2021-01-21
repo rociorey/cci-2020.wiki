@@ -18,6 +18,8 @@
 
 ['Code as creative medium' book](https://mitpress.mit.edu/books/code-creative-medium)
 
+['A brief introduction to decolonial computing' article by Syed Mustafa Ali](https://www.researchgate.net/publication/303980379_A_brief_introduction_to_decolonial_computing)
+
 ## Web
 [Beginner Web Design using HTML5, CSS3 & Visual Studio Code](https://www.youtube.com/watch?v=C5QFHp1oAws&fbclid=IwAR0hVWm1sHzlImtrFnXs1hF9j8XyaIhY1juEnvmHG0InYJ1aloMS5aStnGw)
 
