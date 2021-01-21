@@ -15,3 +15,5 @@
 [Gladys West](https://en.wikipedia.org/wiki/Gladys_West) - mathematician
 
 [John Thompson](https://en.wikipedia.org/wiki/John_Thompson_(inventor)) - inventor of Lingo
+
+[Lee 'Scratch' Perry](https://en.wikipedia.org/wiki/Lee_%22Scratch%22_Perry) - Jamaican record producer
