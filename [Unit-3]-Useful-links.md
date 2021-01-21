@@ -1,3 +1,8 @@
+## Lesson relevant documents
+[Technical feedback questions by Alice](https://artslondon-my.sharepoint.com/:x:/g/personal/a_stewart_arts_ac_uk/EZXlKFGUANFKq_HrQqhmTlwBlBS8QjmAY7OMOkykXHwfjA?e=OejAqP)
+
+[Assessment checklist by Alice](https://artslondon-my.sharepoint.com/:w:/g/personal/a_stewart_arts_ac_uk/EdJKhrLF_x5Njdkj-qrqyYUBp_77YVTNeOKmgPpVfBF3iw?e=Wk55aD)
+
 ## Physical Computing
 [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
 
