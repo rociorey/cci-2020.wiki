@@ -157,3 +157,5 @@
 
 ## Advice 
 [Ira Glass on storytelling](https://vimeo.com/24715531)
+
+[Milton Glaser on 10 things he's learnt](https://www.miltonglaser.com/files/Essays-10things-8400.pdf)
