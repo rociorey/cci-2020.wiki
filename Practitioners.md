@@ -10,6 +10,8 @@
 
 [Daphne Oram](https://en.wikipedia.org/wiki/Daphne_Oram) - electronic music pioneer
 
+[Wendy Carlos](https://en.wikipedia.org/wiki/Wendy_Carlos) - electronic music pioneer
+
 [Gladys West](https://en.wikipedia.org/wiki/Gladys_West) - mathematician
 
 [John Thompson](https://en.wikipedia.org/wiki/John_Thompson_(inventor)) - inventor of Lingo
