@@ -78,6 +78,8 @@
 
 [Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
 
+[Jantar Mantar](https://en.wikipedia.org/wiki/Jantar_Mantar)
+
 ## Machine Learning / Artificial Intelligence
 [Moral Machine website](https://www.moralmachine.net/) : platform questioning the moral of decisions taken by machines
 
