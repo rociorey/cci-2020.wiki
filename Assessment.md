@@ -8,4 +8,6 @@
 
 [[First term] Hand in info in Notion by Gabrielle Ngoo](https://www.notion.so/Uni-requirements-and-hand-in-s-b4ee2a8c62d84a119939ecf694c05c71)
 
+[[Unit 3] Assessment checklist by Alice Steward](https://artslondon-my.sharepoint.com/:w:/g/personal/a_stewart_arts_ac_uk/EdJKhrLF_x5Njdkj-qrqyYUBp_77YVTNeOKmgPpVfBF3iw?e=Wk55aD))
+
 
