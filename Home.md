@@ -2,7 +2,7 @@
 
 [Shortcuts](https://github.com/rociorey/cci-2020/wiki/Shortcuts)
 
-[Useful links](https://github.com/rociorey/cci-2020/wiki/Useful-links)
+[Useful resources](https://github.com/rociorey/cci-2020/wiki/Useful-Resources)
 
 [Assessment](https://github.com/rociorey/cci-2020/wiki/Assessment)
 
