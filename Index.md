@@ -1,4 +1,4 @@
-# Index: 
+## General
 
 [Shortcuts](https://github.com/rociorey/cci-2020/wiki/Shortcuts)
 
