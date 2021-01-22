@@ -23,10 +23,9 @@
 * [LCD Display guide](https://www.makerguides.com/character-lcd-arduino-tutorial/)
 
 
-## Node.js
+### Server side
 
-[Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
-
-[Node Serial Port explanation](https://serialport.io/docs/guide-about)
-
-[Serial to browser using Node.js](http://www.tigoe.com/pcomp/code/arduinowiring/1096/)
+> ### Node.js
+* [Node.js tutorial YT](https://www.youtube.com/watch?v=TlB_eWDSMt4)
+* [Node Serial Port explanation](https://serialport.io/docs/guide-about)
+* [Serial to browser using Node.js](http://www.tigoe.com/pcomp/code/arduinowiring/1096/)
