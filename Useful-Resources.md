@@ -133,15 +133,9 @@
 * [Milton Glaser on 10 things he's learnt](https://www.miltonglaser.com/files/Essays-10things-8400.pdf)
 
 ## Artists, designers, books etc!
-
-### [Creative Applications Net](https://www.creativeapplications.net/)
-
-### [Practitioners]( https://github.com/rociorey/cci-2020/wiki/Practitioners): artists, designers, scientists...
-
-### [Exhibitions](https://github.com/rociorey/cci-2020/wiki/Exhibitions)
-
-### [Books](https://github.com/rociorey/cci-2020/wiki/Books)
-
-### [Quotes](https://github.com/rociorey/cci-2020/wiki/Quotes)
-
-### [Glossary](https://github.com/rociorey/cci-2020/wiki/Glossary)
+* [Creative Applications Net](https://www.creativeapplications.net/)
+* [Practitioners]( https://github.com/rociorey/cci-2020/wiki/Practitioners): artists, designers, scientists...
+* [Exhibitions](https://github.com/rociorey/cci-2020/wiki/Exhibitions)
+* [Books](https://github.com/rociorey/cci-2020/wiki/Books)
+* [Quotes](https://github.com/rociorey/cci-2020/wiki/Quotes)
+* [Glossary](https://github.com/rociorey/cci-2020/wiki/Glossary)
