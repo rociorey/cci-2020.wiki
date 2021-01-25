@@ -82,6 +82,8 @@
 ### openFrameworks
 * [Learning page](https://openframeworks.cc/learning/)
 * [Learning resources list](https://github.com/openframeworks/openFrameworks/wiki/Resources-for-Learning)
+* [Lewis Lepton's YT playlist](https://www.youtube.com/watch?v=dwt2NAd1ZYY&list=PL4neAtv21WOlqpDzGqbGM_WN2hc5ZaVv7&index=1&pbjreload=101)
+* [Dan Buzzo's YT channel](https://www.youtube.com/c/danbuzzo/videos)
 
 ### GitHub
 * [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
