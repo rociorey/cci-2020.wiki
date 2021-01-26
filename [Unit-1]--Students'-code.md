@@ -75,3 +75,6 @@
 * [Linda Cebecauerova - alien invasion](https://editor.p5js.org/LindaCebe/sketches/-QYIKGHyx)
 * [Tilly Cullen - random expressions](https://editor.p5js.org/TCullen/sketches/gy98sHDm7)
 * [Imogen Fox - Types of variability Mock Example](https://editor.p5js.org/ilf98/sketches/i-qn3rZWJ)
+
+### 26.01.21 -
+[Arrays - Longest line by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/z5UKITVBf)
