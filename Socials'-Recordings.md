@@ -1,2 +1,3 @@
 ### 23.01.21 -
-* [GitHub intro by Rocio Rey]("23.01.21_Social_GithubByRocio.mp4")
+* [GitHub intro by Rocio Rey](https://vimeo.com/user115644876/review/505107481/8a4f350ca7)
+* [Vegan quesadilla cooking by Agata Slomka](https://vimeo.com/user115644876/review/505107416/29734612af)
