@@ -10,5 +10,5 @@
 
 ## Socials
 * [Skillshare document](https://docs.google.com/document/d/18lyxo4bgod8xEMeItVeAY_P_2KR74LAvCqsJKGN5en8/edit)
-* [Session recordings - Coming soon]
+* [Socials recordings](https://github.com/rociorey/cci-2020/wiki/Socials'-Recordings)
 
