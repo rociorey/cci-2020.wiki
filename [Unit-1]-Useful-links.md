@@ -19,6 +19,7 @@
 * [P5 Global and instance mode](https://github.com/processing/p5.js/wiki/Global-and-instance-mode)
 * [P5 transformations explanation](https://genekogan.com/code/p5js-transformations/)
 * ['Generative design' book P5 sketches](http://www.generative-gestaltung.de/2/)
+* [For loops explication](https://www.youtube.com/watch?v=bEyTZ5ZZxZs)
 
 ### Other programming languages
 
