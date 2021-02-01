@@ -21,6 +21,7 @@
 ### Games
 * [Nintendo developer talk YT video](https://www.youtube.com/watch?v=QyMsF31NdNc)
 * [Miegakure" a 4D game](https://www.youtube.com/watch?v=0t4aKJuKP0Q)
+* [Paperclip game](https://www.decisionproblem.com/paperclips/index2.html)
 
 ### Licences
 * [Beloved Community Licence](https://douglass.io/the-bcl)
