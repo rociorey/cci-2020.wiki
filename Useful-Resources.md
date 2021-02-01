@@ -41,6 +41,7 @@
 * ['A brief introduction to decolonial computing' article by Syed Mustafa Ali](https://www.researchgate.net/publication/303980379_A_brief_introduction_to_decolonial_computing)
 * [Interview with Lawrence Lek on Sinofuturism](https://medium.com/@sinethetamag/conversation-lawrence-lek-talks-sinofuturism-automation-identity-and-communism-1ce35f2a11d1)
 * [School for poetic computation website](https://sfpc.io/)
+* [Reaction diffusion](https://pmneila.github.io/jsexp/grayscott/)
 
 ### Internet
 * [How internet works YT video](https://www.youtube.com/watch?v=7_LPdttKXPc) : explains what a server, client etc is
