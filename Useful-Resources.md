@@ -89,6 +89,10 @@
 * [Dan Buzzo's YT channel](https://www.youtube.com/c/danbuzzo/videos)
 * [4 week openFrameworks course by Goldsmith University](http://pkmital.com/home/teaching/introduction-to-openframeworks/)
 
+### App development
+> ### Swift
+* [CodeWithChris Swift for Beginners YT Playlist](https://www.youtube.com/watch?v=ySa58y1SRy0&list=PLMRqhzcHGw1b89DXHOVA77ozWXWmuBkWX)
+
 ### GitHub
 * [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
 
