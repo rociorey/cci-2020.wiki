@@ -3,7 +3,7 @@
 [[Unit 4] Useful links](https://github.com/rociorey/cci-2020/wiki/%5BUnit-4%5D-Useful-Links)
 
 ### Lectures
-* 
+* [**[01.03.21]** Car Safety List on Etherpad](https://etherpad.wikimedia.org/p/CarSafetyList)
 
 ### Swift book
 Giulia Leoni has been making screenshots of the Swift book for everyone with a PC who can't go through it! 
