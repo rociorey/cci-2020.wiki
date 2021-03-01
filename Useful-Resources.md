@@ -26,6 +26,9 @@
 ### Licences
 * [Beloved Community Licence](https://douglass.io/the-bcl)
 
+### Collaboration
+* [Etherpad tool](https://etherpad.wikimedia.org/)
+
 ## Computing
 
 ### Computing History
