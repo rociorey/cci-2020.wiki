@@ -7,4 +7,4 @@
 
 ### Swift book
 Giulia Leoni has been making screenshots of the Swift book for everyone with a PC who can't go through it! 
-[Develop in Swift part 1](https://github.com/rociorey/cci-2020/blob/main/Develop%20in%20Swift%201.pdf)
+* [Develop in Swift part 1](https://github.com/rociorey/cci-2020/blob/main/Develop%20in%20Swift%201.pdf)
