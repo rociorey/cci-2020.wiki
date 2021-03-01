@@ -4,3 +4,6 @@
 
 ### Lectures
 * 
+
+### Swift book
+Giulia Leoni has been making screenshots of the Swift book for everyone with a PC who can't go through it! 
