@@ -61,11 +61,9 @@
 * [Text & Language - Letter Frequency by Mara Cosleacara](https://editor.p5js.org/maracosleacara/sketches/Zm8dRaFXI)
 
 ### 14.12.20 -
-[Text & Language - Nonesense words by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/iu0jtRq_T)
-
-[Simulation - Circle Packing by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/JQYSJH57q)
-
-[Simulation - Fractal Tree by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/ozyPawIdV)
+* [Text & Language - Nonesense words by Joel Gethin Lewis](https://editor.p5js.org/jgl/sketches/iu0jtRq_T)
+* [Simulation - Circle Packing by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/JQYSJH57q)
+* [Simulation - Fractal Tree by Josef Murmann](https://editor.p5js.org/JosefMurmann/sketches/ozyPawIdV)
 
 ### Mock -
 
