@@ -28,4 +28,4 @@
 [Shared Document for feedback](https://artslondon-my.sharepoint.com/:w:/g/personal/a_stewart_arts_ac_uk/EbeZdhjv8XNEmoebd-Kzfw0B7DfWR3YgQpeHNNzYE4AKhQ?e=hYlOvT)
 
 ### Final projects
-* [_Light memories_ final video by Rocio Rey](https://vimeo.com/510703045)[_Light memories_ process video by Rocio Rey](https://vimeo.com/510703290)
+* [_Light memories_ final video by Rocio Rey](https://vimeo.com/510703045) ----- [_Light memories_ process video by Rocio Rey](https://vimeo.com/510703290)
