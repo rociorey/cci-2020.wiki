@@ -6,5 +6,5 @@
 * [Etherpad tool](https://etherpad.wikimedia.org/)
 
 ### __Other
-* [Iorama](https://iorama.studio/)Flipbook animation app
+* [Iorama](https://iorama.studio/) Flipbook animation app
 
