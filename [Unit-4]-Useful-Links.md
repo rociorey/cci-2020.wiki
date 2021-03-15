@@ -7,4 +7,6 @@
 
 ### __Other
 * [Iorama](https://iorama.studio/) Flipbook animation app
+* [Synthopia](https://www.synthtopia.com/content/2015/01/05/new-app-wilsonic-lets-you-explore-profound-microtonal-harmonies/)
+* [Isartrum](https://isartum.net/)
 
