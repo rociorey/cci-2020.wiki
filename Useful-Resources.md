@@ -29,6 +29,9 @@
 ### Collaboration
 * [Etherpad tool](https://etherpad.wikimedia.org/)
 
+### News
+* [BBC article on King's Cross facial recognition](https://www.bbc.co.uk/news/technology-49564957)
+
 ## Computing
 
 ### Computing History
