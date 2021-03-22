@@ -14,6 +14,7 @@
 ### Design
 * [Programming Design Systems](https://programmingdesignsystems.com/)
 * [Converting colours website](https://convertingcolors.com/)
+* [Future Learn course - Introduction to UX and accessible design](https://www.futurelearn.com/courses/introduction-to-ux-and-accessible-design)
 
 > ### Portfolio 
 * [Introbots project development](https://www.behance.net/gallery/69142363/Introbots): nice example of a way of explaining a physical computing project
@@ -116,6 +117,7 @@
 * [Machine Learning for creativity and design](https://neurips2020creativity.github.io/): NeurIPS is the main international ML conference
 * ['Augmenting Human Intellect' book by Douglas Engelbart](https://www.dougengelbart.org/content/view/138/#6)
 * [The verge article on the Portrait of Edmond Belamy](https://www.theverge.com/2018/10/23/18013190/ai-art-portrait-auction-christies-belamy-obvious-robbie-barrat-gans)
+* [Article on politics of images learning in ML](https://excavating.ai/)
 
 ### Physical Computing
 * [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
