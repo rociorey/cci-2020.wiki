@@ -146,6 +146,7 @@
 * [The little book of meditation](https://www.goodreads.com/book/show/41717829-the-little-book-of-meditation): Joel's favourite meditation book
 * ['Meditation now' book](https://www.amazon.com/Meditation-Now-Beginners-Elizabeth-Reninger/dp/1623154979)
 * ['Headspace' on Netflix](headspace.com/netflix)
+* [Monthly wins tracker template](https://www.confidentandkillingit.com/shop/monthly-wins-tracker)
 
 ### Advice 
 * [Ira Glass on storytelling](https://vimeo.com/24715531)
