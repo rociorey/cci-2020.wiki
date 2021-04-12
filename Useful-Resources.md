@@ -40,6 +40,7 @@
 * [Compiler video explanation](https://www.youtube.com/watch?v=QXjU9qTsYCc)
 * [Jantar Mantar](https://en.wikipedia.org/wiki/Jantar_Mantar)
 * [Creative economy system](https://en.wikipedia.org/wiki/Creative_economy_(economic_system))
+* ["The problem with Time and Timezones" YT video](https://www.youtube.com/watch?v=-5wpm-gesOY)
 
 ### Creative Coding
 
