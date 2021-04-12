@@ -100,6 +100,7 @@
 ### App development
 > ### Swift
 * [CodeWithChris Swift for Beginners YT Playlist](https://www.youtube.com/watch?v=ySa58y1SRy0&list=PLMRqhzcHGw1b89DXHOVA77ozWXWmuBkWX)
+* [Comparing dates](https://www.hackingwithswift.com/example-code/system/how-to-check-whether-one-date-is-similar-to-another) || [Comparing date syntax](https://developer.apple.com/documentation/foundation/nsdate/1409748-compare)
 
 ### GitHub
 * [How to set up GitHub Coding Train video](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLozRqGzj97d02YjR5JVqDwN2K0cAiT7VK&ab_channel=TheCodingTrain)
