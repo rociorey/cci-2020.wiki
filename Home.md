@@ -9,7 +9,7 @@
 * [Unit 3: Visual coding & Physical computing](https://github.com/rociorey/cci-2020/wiki/%5BUnit-3%5D-Visual-coding-&-Physical-computing)
 * [Unit 4: Coding for Collaborative App Development](https://github.com/rociorey/cci-2020/wiki/%5BUnit-4%5D--Coding-for-Collaborative-App-Development)
 * [Unit 5: Work and the Digital Creative Industries](https://github.com/rociorey/cci-2020/wiki/%5BUnit-5%5D-Work-and-the-Digital-Creative-Industries)
-* [Unit 6: Creative Practice: Computational Environments](https://github.com/rociorey/cci-2020/wiki/%5BUnit-5%5D-Creative-Practice:-Computational-Environments)
+* [Unit 6: Creative Practice: Computational Environments](https://github.com/rociorey/cci-2020/wiki/%5BUnit-6%5D-Creative-Practice:-Computational-Environments)
 
 
 ## Socials
