@@ -45,6 +45,7 @@
 ### Creative Coding
 
 * [Awesome Creative Coding github wiki](https://github.com/terkelg/awesome-creative-coding)
+* [Creative coding minilist](https://github.com/CreativeCodeBerlin/creative-coding-minilist)
 * ['Code as creative medium' book](https://mitpress.mit.edu/books/code-creative-medium)
 * ['A brief introduction to decolonial computing' article by Syed Mustafa Ali](https://www.researchgate.net/publication/303980379_A_brief_introduction_to_decolonial_computing)
 * [Interview with Lawrence Lek on Sinofuturism](https://medium.com/@sinethetamag/conversation-lawrence-lek-talks-sinofuturism-automation-identity-and-communism-1ce35f2a11d1)
