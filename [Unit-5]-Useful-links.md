@@ -14,3 +14,5 @@
 * [Creating your own annotated bibliography PDF]()
 * [Annotated bibliography examples Doc]()
 * [Alex Fefegha's article on Speculative Futures](https://medium.com/thoughts-and-reflections/future-oriented-design-c8b4a458a722): Example of a literature review
+* [Cite them right](https://www.citethemrightonline.com/)
+* [Cite this for me](https://www.citethisforme.com/)
