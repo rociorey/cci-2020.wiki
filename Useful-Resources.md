@@ -122,6 +122,7 @@
 * [The verge article on the Portrait of Edmond Belamy](https://www.theverge.com/2018/10/23/18013190/ai-art-portrait-auction-christies-belamy-obvious-robbie-barrat-gans)
 * [Article on politics of images learning in ML](https://excavating.ai/)
 * [Anatomy of an AI system](https://anatomyof.ai/)
+* [List of Tensorflow resources](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
 
 ### Physical Computing
 * [Electricity explanation](https://learn.sparkfun.com/tutorials/what-is-electricity/all)
