@@ -98,7 +98,9 @@
 * [Dan Buzzo's YT channel](https://www.youtube.com/c/danbuzzo/videos)
 * [4 week openFrameworks course by Goldsmith University](http://pkmital.com/home/teaching/introduction-to-openframeworks/)
 
-### App development
+### Apps
+* [List of cool apps](https://loadmo.re/)
+
 > ### Swift
 * [CodeWithChris Swift for Beginners YT Playlist](https://www.youtube.com/watch?v=ySa58y1SRy0&list=PLMRqhzcHGw1b89DXHOVA77ozWXWmuBkWX)
 * [Comparing dates](https://www.hackingwithswift.com/example-code/system/how-to-check-whether-one-date-is-similar-to-another) || [Comparing date syntax](https://developer.apple.com/documentation/foundation/nsdate/1409748-compare)
