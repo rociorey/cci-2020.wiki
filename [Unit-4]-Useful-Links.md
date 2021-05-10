@@ -8,6 +8,9 @@
 ### Computing
 * ["The problem with Time and Timezones" YT video](https://www.youtube.com/watch?v=-5wpm-gesOY)
 
+### Apps
+*[List of cool apps](https://loadmo.re/)
+
 ### Tools
 ### __Collaboration
 * [Etherpad tool](https://etherpad.wikimedia.org/)
