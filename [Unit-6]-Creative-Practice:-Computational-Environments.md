@@ -10,3 +10,4 @@
 
 ### [13.05.21] Daniel Vera
 * [Daniel Vera's studio website](https://rareastudio.com/)
+* [360 images source](https://hdrihaven.com/hdris/)
