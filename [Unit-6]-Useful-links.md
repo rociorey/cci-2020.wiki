@@ -7,3 +7,5 @@
 ### Machine Learning
 * [List of Tensorflow resources](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
 
+### Video
+* [Hand brake video encoder](https://handbrake.fr/)
